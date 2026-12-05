@@ -25,8 +25,25 @@ from .security import POLICY,canonical,redact
 
 ROOT=Path(__file__).resolve().parents[2]
 
-def error(code,message,status=400):
-    return JSONResponse({'error':{'code':code,'message':message,'request_id':secrets.token_hex(6)}},status_code=status)
+SECURITY_HEADERS = {
+    'X-Content-Type-Options': 'nosniff',
+    'Referrer-Policy': 'no-referrer',
+    'Cache-Control': 'no-store',
+    'Content-Security-Policy': (
+        "default-src 'self'; img-src 'self' data: blob:; "
+        "style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; "
+        "font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'"
+    ),
+}
+
+
+def error(code, message, status=400):
+    """Redacted errors retain the same browser protections as successful responses."""
+    return JSONResponse(
+        {'error': {'code': code, 'message': message, 'request_id': secrets.token_hex(6)}},
+        status_code=status,
+        headers=SECURITY_HEADERS,
+    )
 def unique_pairs(pairs):
     result={}
     for k,v in pairs:
@@ -80,10 +97,7 @@ def create_app(db_path=None):
         try:response=await call_next(request)
         except TimeoutError:return error('DATABASE_BUSY','Another local request owns this database; retry shortly.',503)
         except Exception:return error('RUNTIME','Operation failed safely; inspect local test evidence.',503)
-        response.headers['X-Content-Type-Options']='nosniff'
-        response.headers['Referrer-Policy']='no-referrer'
-        response.headers['Content-Security-Policy']="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'"
-        response.headers['Cache-Control']='no-store'
+        response.headers.update(SECURITY_HEADERS)
         return response
 
     @app.exception_handler(DomainError)

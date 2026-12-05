@@ -57,6 +57,7 @@ class GeminiOperatorClient:
             raise OperatorError('GEMINI_UNAVAILABLE','Gemini is unavailable or returned an invalid response.') from None
 
     def propose(self,messages,timeout=30):
+        """Return a strict proposal or a bounded error for malformed provider output."""
         if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
         if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
         if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
@@ -75,20 +76,55 @@ class GeminiOperatorClient:
         body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
         start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
         try:
-            if not isinstance(response,dict):raise ValueError('response')
-            candidates=response['candidates']
-            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
-            candidate=candidates[0]
-            if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
-            parts=candidate['content']['parts']
-            if not isinstance(parts,list) or len(parts)!=1 or not isinstance(parts[0],dict) or not set(parts[0]).issubset({'text','thoughtSignature'}) or 'text' not in parts[0] or not isinstance(parts[0]['text'],str):raise OperatorError('MODEL_FORMAT','Gemini must return one JSON text part without a reasoning trace.')
-            if 'thoughtSignature' in parts[0] and not isinstance(parts[0]['thoughtSignature'],str):raise OperatorError('MODEL_FORMAT','Gemini returned an invalid opaque signature.')
-            proposal=validate_proposal(_json(parts[0]['text']))
-            usage=response.get('usageMetadata',{});safe_usage={}
-            for source,target in [('promptTokenCount','prompt_tokens'),('candidatesTokenCount','completion_tokens'),('totalTokenCount','total_tokens')]:
-                value=usage.get(source)
-                if type(value) is int and 0<=value<=32768:safe_usage[target]=value
-            if safe_usage.get('completion_tokens',0)>256:raise OperatorError('MODEL_OUTPUT_LIMIT','Gemini exceeded its configured output bound.')
-        except OperatorError:raise
-        except (ValueError,TypeError,KeyError,IndexError,RecursionError):raise OperatorError('MODEL_FORMAT','Gemini returned malformed JSON output.') from None
+            if not isinstance(response, dict):
+                raise ValueError("response")
+            candidates = response["candidates"]
+            if not isinstance(candidates, list) or len(candidates) != 1:
+                raise ValueError("candidates")
+            candidate = candidates[0]
+            if not isinstance(candidate, dict):
+                raise ValueError("candidate")
+            if candidate.get("finishReason") != "STOP":
+                raise OperatorError("MODEL_TRUNCATED", "Gemini did not finish a bounded JSON proposal.")
+
+            content = candidate["content"]
+            if not isinstance(content, dict):
+                raise ValueError("content")
+            parts = content["parts"]
+            if (
+                not isinstance(parts, list)
+                or len(parts) != 1
+                or not isinstance(parts[0], dict)
+                or not set(parts[0]).issubset({"text", "thoughtSignature"})
+                or not isinstance(parts[0].get("text"), str)
+            ):
+                raise OperatorError(
+                    "MODEL_FORMAT",
+                    "Gemini must return one JSON text part without a reasoning trace.",
+                )
+            if "thoughtSignature" in parts[0] and not isinstance(parts[0]["thoughtSignature"], str):
+                raise OperatorError("MODEL_FORMAT", "Gemini returned an invalid opaque signature.")
+            proposal = validate_proposal(_json(parts[0]["text"]))
+
+            # Missing usage is valid; a present value must be a JSON object.
+            # Provider metadata never changes tool authority or request limits.
+            usage = response.get("usageMetadata", {})
+            if not isinstance(usage, dict):
+                raise ValueError("usageMetadata")
+            safe_usage = {}
+            for source, target in [
+                ("promptTokenCount", "prompt_tokens"),
+                ("candidatesTokenCount", "completion_tokens"),
+                ("totalTokenCount", "total_tokens"),
+            ]:
+                value = usage.get(source)
+                if type(value) is int and 0 <= value <= 32768:
+                    safe_usage[target] = value
+            if safe_usage.get("completion_tokens", 0) > 256:
+                raise OperatorError("MODEL_OUTPUT_LIMIT", "Gemini exceeded its configured output bound.")
+        except OperatorError:
+            raise
+        except (ValueError, TypeError, KeyError, IndexError, RecursionError):
+            raise OperatorError("MODEL_FORMAT", "Gemini returned malformed JSON output.") from None
+
         return {'proposal':proposal,'latency_ms':elapsed,'usage':safe_usage,'finish_reason':'stop','model_id':self.model_id}

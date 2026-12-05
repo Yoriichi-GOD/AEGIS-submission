@@ -1,6 +1,8 @@
 > **Compact source export for the evaluator (<10 MB).** The original [AEGIS engineering archive](https://github.com/Yoriichi-GOD/AEGIS) is preserved. This repository contains the complete application source, tests, small fictional datasets, and two small advisory-classifier JSON artifacts. Artwork, videos, large model binaries and historical evidence archives are distributed separately. The setup command restores revision-pinned artwork with SHA256 checks before building. No credential is required for the scripted local laboratory.
 
-**Chosen vertical:** Clash of Commits, PS-CYB-02 — live security guard for AI assistants and tools. The chat demonstration includes three long fictional workflows. [Approach, logic and assumptions](docs/ARCHITECTURE.md) · [Complex case guide](docs/COMPLEX_CASES.md) · [Evaluation evidence map](docs/EVALUATOR_READINESS.md).
+[![Verify local gateway](https://github.com/Yoriichi-GOD/AEGIS-submission/actions/workflows/verify.yml/badge.svg)](https://github.com/Yoriichi-GOD/AEGIS-submission/actions/workflows/verify.yml) · [Recorded public preview](https://aegis-three-topaz.vercel.app) · [Clean CI run](https://github.com/Yoriichi-GOD/AEGIS-submission/actions/runs/47470690112)
+
+**Chosen vertical:** Clash of Commits, PS-CYB-02 — live security guard for AI assistants and tools. The chat demonstration includes three long fictional workflows. [Approach, logic and assumptions](docs/ARCHITECTURE.md) · [Complex case guide](docs/COMPLEX_CASES.md) · [Evaluation evidence map](docs/EVALUATOR_READINESS.md) · [Latest hardening evidence](docs/HARDENING_20261205.md).
 
 <p align="center">
   <img src="docs/github/brand-banner.svg" width="100%" alt="AEGIS — The Citadel of Trust. Let agents think freely. Make every consequential action earn permission." />
@@ -13,7 +15,7 @@
 
 <p align="center">
   <a href="docs/REVIEWER_GUIDE.md"><strong>Start here</strong></a> ·
-  <a href="submission/AEGIS_Desi_Ghee_Judge_Ready.pptx">Submission deck</a> ·
+  <a href="https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx">Submission deck</a> ·
   <a href="#measured-evidence">Evidence</a> ·
   <a href="#run-locally">Run locally</a> ·
   <a href="#explore-the-repository">Source map</a>
@@ -21,7 +23,7 @@
 
 AEGIS is a working local laboratory for **authorizing an AI agent's tool actions**. A server-created grant limits tools, resources, destinations and budgets. Every effect crosses a deterministic dispatcher; text inspection is advisory. Exact approvals cover one bounded request, while hard denies remain denied.
 
-The app supports both **scripted comparisons** and **optional real Qwen3-4B or Google Gemini operators** that chooses its next tool from actual observations. Documents, tickets and inboxes are fictional; authorization decisions, database effects, approvals and receipts are real. The full execution gateway remains local. The included public preview is a recorded, non-executing demonstration, and no real external-effect connector is present.
+The app supports both **scripted comparisons** and **optional real Qwen3-4B or Google Gemini operators** that chooses its next tool from actual observations. Documents, tickets and inboxes are fictional; authorization decisions, database effects, approvals and receipts are real. The full execution gateway remains local. The [public preview](https://aegis-three-topaz.vercel.app) is a recorded, non-executing demonstration, and no real external-effect connector is present.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Yoriichi-GOD/AEGIS/51723316a1c442fdbe43edc03ed622106dd2d2bc/docs/github/screenshots/01_landing.png"><img src="https://raw.githubusercontent.com/Yoriichi-GOD/AEGIS/51723316a1c442fdbe43edc03ed622106dd2d2bc/docs/github/screenshots/01_landing.png" width="100%" alt="Actual AEGIS landing page with the Citadel illustration, Run a raid entry point and illustrated dispatch sequence" /></a>
@@ -109,7 +111,7 @@ flowchart LR
 
 ## Run locally
 
-**Requirements:** Python 3.12 or uv, and Node.js 22.19+ with npm. Windows is the executed environment; fresh-machine and cross-platform operation are not established by the recorded release checks.
+**Requirements:** Python 3.12 or uv, and Node.js 22.19+ with npm. Windows release checks and a clean Ubuntu CI install/build/test run are recorded. The launcher itself has not been exercised on every operating system.
 
 ```powershell
 git clone https://github.com/Yoriichi-GOD/AEGIS-submission.git
@@ -141,13 +143,15 @@ The supported application is one local process. There are no real shell, file, e
 
 ## Presentation and supporting documents
 
-[Watch/download the narrated Gemini demo](brag-output-20261204-gemini/brag.mp4) · [Demo production and verification](brag-output-20261204-gemini/README.md) · [Actual Gemini outcomes](evidence/gemini/20261204-live-attempt-2)
+Presentation binaries, video and older captures open from the revision-pinned original archive; they are excluded from this compact source checkout. [Archive link audit](docs/ARCHIVE_LINKS.json).
+
+[Watch/download the narrated Gemini demo](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/brag-output-20261204-gemini/brag.mp4) · [Demo production and verification](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/brag-output-20261204-gemini/README.md) · [Actual Gemini outcomes](https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/gemini/20261204-live-attempt-2)
 
 The first live Gemini attempt failed on its second provider request; two later end-to-end browser runs passed. No scripted fallback was used. The video includes the actual completed Gemini receipt capture and labels the separate authored Citadel comparison.
 
 | Artifact | Open |
 | :--- | :--- |
-| **Current Desi Ghee deck** | [Editable PowerPoint](submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) |
+| **Current Desi Ghee deck** | [Editable PowerPoint](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) |
 | Reviewer path | [Walkthrough, proof and limits](docs/REVIEWER_GUIDE.md) |
 | Current engineering evidence | [Execution closeout](docs/PLAN_EXECUTION_CLOSEOUT.md) · [Verification receipt](evidence/plan-execution/verification.json) |
 | Reproduction and research | [Evaluation protocol](docs/EVALUATION_PROTOCOL.md) · [External text checks](docs/EXTERNAL_EVALUATION.md) · [Model card](models/MODEL_CARD.md) |
@@ -156,7 +160,7 @@ The first live Gemini attempt failed on its second provider request; two later e
 <details>
 <summary><strong>Preserved earlier presentation checkpoints</strong></summary>
 
-[Prior final deck](submission/AEGIS_Desi_Ghee_Final.pptx) · [Refined deck](submission/AEGIS_Desi_Ghee_Refined.pptx) · [Original template draft](submission/AEGIS_Official_Template_Draft.pptx)
+[Prior final deck](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Final.pptx) · [Refined deck](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Refined.pptx) · [Original template draft](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Official_Template_Draft.pptx)
 
 These files retain their historical claims. Use the current evidence table and release receipt for the accepted measurements. Repository publication does not establish event eligibility or organizer acceptance.
 
@@ -171,7 +175,7 @@ These files retain their historical claims. Use the current evidence table and r
 | [`fixtures/`](fixtures) · [`backend/aegis/evaluation/`](backend/aegis/evaluation) | Authored cases, isolated arms and state-based scoring |
 | [`evidence/plan-execution/`](evidence/plan-execution) | Current measured outputs, negative results and verification |
 | [`models/`](models) · [`scripts/`](scripts) | Model metadata, pinned setup, launch, evaluation and export tools |
-| [`docs/`](docs) · [`submission/`](submission) | Contracts, research, reviewer guide and editable decks |
+| [`docs/`](docs) · [`submission/`](https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/submission) | Contracts, research, reviewer guide and editable decks |
 | [`docs/github/`](docs/github) | Original banner and byte-preserved application captures with provenance |
 
 ## Team and attribution

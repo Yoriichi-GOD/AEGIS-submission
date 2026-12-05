@@ -36,7 +36,7 @@ The targeted regression suite is [defense-map.spec.ts](../frontend/tests/defense
 - At 390 and 320px, all eight list controls have at least 44px height, load their artwork and work with reduced motion and keyboard input.
 - Mobile accessibility scans have no serious or critical WCAG A/AA findings, and the map needs no external network requests.
 
-The complete frontend suite also exercises three-arm runs, exact approval/rejection, session isolation, immutable replay, downloads, detector panels, errors and retries, route accessibility and validated response handling. Results, layout measurements, asset hashes and actual browser captures are retained under [evidence/official-map](../evidence/official-map). Earlier backend and benchmark results remain separate checkpoints; this visual revision does not remeasure them.
+The complete frontend suite also exercises three-arm runs, exact approval/rejection, session isolation, immutable replay, downloads, detector panels, errors and retries, route accessibility and validated response handling. Results, layout measurements, asset hashes and actual browser captures are retained under [evidence/official-map](https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/official-map). Earlier backend and benchmark results remain separate checkpoints; this visual revision does not remeasure them.
 
 The first regression run caught overlapping Archive and Vault hit areas at 1100px. The Archive moved upward and the map gained a minimum tablet height. The failing log remains in `tests-first-attempt.log`; final results are in `tests.log` and `frontend-test-results.json`.
 

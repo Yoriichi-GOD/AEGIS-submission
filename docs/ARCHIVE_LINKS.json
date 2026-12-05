@@ -1,0 +1,425 @@
+{
+  "schema_version": "1",
+  "archive_repository": "Yoriichi-GOD/AEGIS",
+  "archive_revision": "a7a8115b7b8e9d5710252f3177e47b82be368082",
+  "validation": "Every rewritten path exists as a tracked file or tracked directory prefix in the public archive Git tree at this revision. Links are archival evidence, not current local test claims.",
+  "baseline_broken_local_links": 52,
+  "rewritten_links": [
+    {
+      "document": "README.md",
+      "line": 144,
+      "prior_target": "brag-output-20261204-gemini/brag.mp4",
+      "archive_path": "brag-output-20261204-gemini/brag.mp4",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/brag-output-20261204-gemini/brag.mp4"
+    },
+    {
+      "document": "README.md",
+      "line": 144,
+      "prior_target": "brag-output-20261204-gemini/README.md",
+      "archive_path": "brag-output-20261204-gemini/README.md",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/brag-output-20261204-gemini/README.md"
+    },
+    {
+      "document": "README.md",
+      "line": 144,
+      "prior_target": "evidence/gemini/20261204-live-attempt-2",
+      "archive_path": "evidence/gemini/20261204-live-attempt-2",
+      "kind": "tree",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/gemini/20261204-live-attempt-2"
+    },
+    {
+      "document": "README.md",
+      "line": 150,
+      "prior_target": "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx"
+    },
+    {
+      "document": "README.md",
+      "line": 159,
+      "prior_target": "submission/AEGIS_Desi_Ghee_Final.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Final.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Final.pptx"
+    },
+    {
+      "document": "README.md",
+      "line": 159,
+      "prior_target": "submission/AEGIS_Desi_Ghee_Refined.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Refined.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Refined.pptx"
+    },
+    {
+      "document": "README.md",
+      "line": 159,
+      "prior_target": "submission/AEGIS_Official_Template_Draft.pptx",
+      "archive_path": "submission/AEGIS_Official_Template_Draft.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Official_Template_Draft.pptx"
+    },
+    {
+      "document": "README.md",
+      "line": 174,
+      "prior_target": "submission",
+      "archive_path": "submission",
+      "kind": "tree",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/submission"
+    },
+    {
+      "document": "README.md",
+      "line": 16,
+      "prior_target": "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx"
+    },
+    {
+      "document": "docs/FORTIFIED_BASE.md",
+      "line": 32,
+      "prior_target": "../evidence/fortified-base/tests.log",
+      "archive_path": "evidence/fortified-base/tests.log",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/tests.log"
+    },
+    {
+      "document": "docs/FORTIFIED_BASE.md",
+      "line": 32,
+      "prior_target": "../evidence/fortified-base/structure-tests.log",
+      "archive_path": "evidence/fortified-base/structure-tests.log",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/structure-tests.log"
+    },
+    {
+      "document": "docs/FORTIFIED_BASE.md",
+      "line": 32,
+      "prior_target": "../evidence/fortified-base/structure/base-structure.json",
+      "archive_path": "evidence/fortified-base/structure/base-structure.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/structure/base-structure.json"
+    },
+    {
+      "document": "docs/FORTIFIED_BASE.md",
+      "line": 32,
+      "prior_target": "../evidence/fortified-base/map-1440.png",
+      "archive_path": "evidence/fortified-base/map-1440.png",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/map-1440.png"
+    },
+    {
+      "document": "docs/FORTIFIED_BASE.md",
+      "line": 32,
+      "prior_target": "../evidence/fortified-base/verification.json",
+      "archive_path": "evidence/fortified-base/verification.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/verification.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 10,
+      "prior_target": "../evidence/functionality/backend-junit.xml",
+      "archive_path": "evidence/functionality/backend-junit.xml",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/backend-junit.xml"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 10,
+      "prior_target": "../evidence/functionality/backend-tests.log",
+      "archive_path": "evidence/functionality/backend-tests.log",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/backend-tests.log"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 11,
+      "prior_target": "../evidence/functionality/frontend-test-results.json",
+      "archive_path": "evidence/functionality/frontend-test-results.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/frontend-test-results.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 12,
+      "prior_target": "../evidence/functionality/functionality-browser.json",
+      "archive_path": "evidence/functionality/functionality-browser.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/functionality-browser.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 13,
+      "prior_target": "../evidence/functionality/browser-final/browser-revision.json",
+      "archive_path": "evidence/functionality/browser-final/browser-revision.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/browser-final/browser-revision.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 14,
+      "prior_target": "../evidence/functionality/http-verification.json",
+      "archive_path": "evidence/functionality/http-verification.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/http-verification.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 15,
+      "prior_target": "../evidence/benchmark/bench-20261128T175113887684Z/report.md",
+      "archive_path": "evidence/benchmark/bench-20261128T175113887684Z/report.md",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/benchmark/bench-20261128T175113887684Z/report.md"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 18,
+      "prior_target": "../submission/AEGIS_Desi_Ghee_Refined.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Refined.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Refined.pptx"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 18,
+      "prior_target": "../evidence/functionality/powerpoint-readback.json",
+      "archive_path": "evidence/functionality/powerpoint-readback.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/powerpoint-readback.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 18,
+      "prior_target": "../evidence/functionality/pitch-validation.json",
+      "archive_path": "evidence/functionality/pitch-validation.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/pitch-validation.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_CLOSEOUT.md",
+      "line": 30,
+      "prior_target": "../evidence/functionality/performance-final/summary.json",
+      "archive_path": "evidence/functionality/performance-final/summary.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality/performance-final/summary.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_V3_CLOSEOUT.md",
+      "line": 17,
+      "prior_target": "../evidence/functionality-v3/integration/independent-detector-audit.json",
+      "archive_path": "evidence/functionality-v3/integration/independent-detector-audit.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/independent-detector-audit.json"
+    },
+    {
+      "document": "docs/FUNCTIONALITY_V3_CLOSEOUT.md",
+      "line": 24,
+      "prior_target": "../evidence/functionality-v3/integration/session-race-red.log",
+      "archive_path": "evidence/functionality-v3/integration/session-race-red.log",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/session-race-red.log"
+    },
+    {
+      "document": "docs/OFFICIAL_DEFENSE_MAP.md",
+      "line": 39,
+      "prior_target": "../evidence/official-map",
+      "archive_path": "evidence/official-map",
+      "kind": "tree",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/official-map"
+    },
+    {
+      "document": "docs/PITCH_JUDGE_REVIEW.md",
+      "line": 35,
+      "prior_target": "../submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx"
+    },
+    {
+      "document": "docs/PITCH_JUDGE_REVIEW.md",
+      "line": 35,
+      "prior_target": "../submission/AEGIS_Desi_Ghee_Judge_Ready.pdf",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Judge_Ready.pdf",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pdf"
+    },
+    {
+      "document": "docs/PITCH_JUDGE_REVIEW.md",
+      "line": 35,
+      "prior_target": "../submission/AEGIS_JUDGE_TALK_TRACK.md",
+      "archive_path": "submission/AEGIS_JUDGE_TALK_TRACK.md",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_JUDGE_TALK_TRACK.md"
+    },
+    {
+      "document": "docs/PITCH_JUDGE_REVIEW.md",
+      "line": 35,
+      "prior_target": "../evidence/github-pitch/iteration2",
+      "archive_path": "evidence/github-pitch/iteration2",
+      "kind": "tree",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/github-pitch/iteration2"
+    },
+    {
+      "document": "docs/PITCH_JUDGE_REVIEW.md",
+      "line": 35,
+      "prior_target": "../evidence/github-pitch/verification.json",
+      "archive_path": "evidence/github-pitch/verification.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/github-pitch/verification.json"
+    },
+    {
+      "document": "docs/PLAN_EXECUTION_CLOSEOUT.md",
+      "line": 15,
+      "prior_target": "../evidence/plan-execution/model-trials/rows.json",
+      "archive_path": "evidence/plan-execution/model-trials/rows.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/plan-execution/model-trials/rows.json"
+    },
+    {
+      "document": "docs/PLAN_EXECUTION_CLOSEOUT.md",
+      "line": 23,
+      "prior_target": "../evidence/plan-execution/external-preflight/closeout.json",
+      "archive_path": "evidence/plan-execution/external-preflight/closeout.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/plan-execution/external-preflight/closeout.json"
+    },
+    {
+      "document": "docs/REFERENCE_BASE_ALIGNMENT.md",
+      "line": 11,
+      "prior_target": "../evidence/reference-base/alignment-diagnosis.json",
+      "archive_path": "evidence/reference-base/alignment-diagnosis.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/reference-base/alignment-diagnosis.json"
+    },
+    {
+      "document": "docs/REFERENCE_BASE_ALIGNMENT.md",
+      "line": 17,
+      "prior_target": "../evidence/reference-base",
+      "archive_path": "evidence/reference-base",
+      "kind": "tree",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/reference-base"
+    },
+    {
+      "document": "docs/REVIEWER_GUIDE.md",
+      "line": 5,
+      "prior_target": "../submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "archive_path": "submission/AEGIS_Desi_Ghee_Judge_Ready.pptx",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx"
+    },
+    {
+      "document": "docs/REVIEWER_GUIDE.md",
+      "line": 25,
+      "prior_target": "github/screenshots/03_comparison.png",
+      "archive_path": "docs/github/screenshots/03_comparison.png",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/docs/github/screenshots/03_comparison.png"
+    },
+    {
+      "document": "docs/REVIEWER_GUIDE.md",
+      "line": 54,
+      "prior_target": "github/screenshots/02_local_operator.png",
+      "archive_path": "docs/github/screenshots/02_local_operator.png",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/docs/github/screenshots/02_local_operator.png"
+    },
+    {
+      "document": "docs/REVIEWER_GUIDE.md",
+      "line": 62,
+      "prior_target": "github/screenshots/04_restored_receipt.png",
+      "archive_path": "docs/github/screenshots/04_restored_receipt.png",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/docs/github/screenshots/04_restored_receipt.png"
+    },
+    {
+      "document": "docs/SEMANTIC_INSPECTOR.md",
+      "line": 23,
+      "prior_target": "../evidence/functionality-v3/integration/actual-semantic-api.json",
+      "archive_path": "evidence/functionality-v3/integration/actual-semantic-api.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/actual-semantic-api.json"
+    },
+    {
+      "document": "docs/SEMANTIC_INSPECTOR.md",
+      "line": 23,
+      "prior_target": "../evidence/functionality-v3/integration/actual-semantic-concurrency.json",
+      "archive_path": "evidence/functionality-v3/integration/actual-semantic-concurrency.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/actual-semantic-concurrency.json"
+    },
+    {
+      "document": "docs/SEMANTIC_INSPECTOR.md",
+      "line": 23,
+      "prior_target": "../evidence/functionality-v3/integration/actual-worker-timeout.json",
+      "archive_path": "evidence/functionality-v3/integration/actual-worker-timeout.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/actual-worker-timeout.json"
+    },
+    {
+      "document": "docs/SEMANTIC_INSPECTOR.md",
+      "line": 23,
+      "prior_target": "../evidence/functionality-v3/integration/independent-detector-audit.json",
+      "archive_path": "evidence/functionality-v3/integration/independent-detector-audit.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/independent-detector-audit.json"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 19,
+      "prior_target": "../evidence/visual-revision/browser-revision.json",
+      "archive_path": "evidence/visual-revision/browser-revision.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/browser-revision.json"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 21,
+      "prior_target": "../evidence/visual-revision/frontend-tests.log",
+      "archive_path": "evidence/visual-revision/frontend-tests.log",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/frontend-tests.log"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 21,
+      "prior_target": "../evidence/visual-revision/backend-tests.log",
+      "archive_path": "evidence/visual-revision/backend-tests.log",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/backend-tests.log"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 23,
+      "prior_target": "../evidence/visual-revision/http-verification.json",
+      "archive_path": "evidence/visual-revision/http-verification.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/http-verification.json"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 23,
+      "prior_target": "../evidence/visual-revision/performance/summary.json",
+      "archive_path": "evidence/visual-revision/performance/summary.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/performance/summary.json"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 25,
+      "prior_target": "../evidence/visual-revision/design-detector.json",
+      "archive_path": "evidence/visual-revision/design-detector.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/design-detector.json"
+    },
+    {
+      "document": "docs/VISUAL_REVISION_ACCEPTANCE.md",
+      "line": 48,
+      "prior_target": "../evidence/visual-revision/verification.json",
+      "archive_path": "evidence/visual-revision/verification.json",
+      "kind": "blob",
+      "url": "https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/visual-revision/verification.json"
+    }
+  ]
+}

@@ -29,7 +29,7 @@ Two new, unmodified official PNGs are `Building_HV_Wall_level_09_1` (asset 65201
 | Structural regressions | Two additional base-specific checks passed; source geometry and real browser projection verified |
 | Build and design checks | Production build passed; mechanical design detector returned no findings |
 
-Results: [regression log](../evidence/fortified-base/tests.log), [base check log](../evidence/fortified-base/structure-tests.log), [layout measurements](../evidence/fortified-base/structure/base-structure.json), [desktop map](../evidence/fortified-base/map-1440.png) and [verification receipt](../evidence/fortified-base/verification.json). Backend tests and benchmarks were not rerun for this scoped UI revision.
+Results: [regression log](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/tests.log), [base check log](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/structure-tests.log), [layout measurements](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/structure/base-structure.json), [desktop map](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/map-1440.png) and [verification receipt](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/fortified-base/verification.json). Backend tests and benchmarks were not rerun for this scoped UI revision.
 
 With the app running, reproduce from the project root:
 

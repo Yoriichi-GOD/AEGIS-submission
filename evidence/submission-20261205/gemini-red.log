@@ -1,0 +1,501 @@
+FFF..FFFF                                                                [100%]
+================================== FAILURES ===================================
+_ test_gemini_malformed_provider_containers_return_format_error[null-candidate] _
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79D0D0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B79D430>
+response = {'candidates': [None]}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79D0D0>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+>           if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+               ^^^^^^^^^^^^^
+E           AttributeError: 'NoneType' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:82: AttributeError
+_ test_gemini_malformed_provider_containers_return_format_error[array-candidate] _
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79FDA0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B79E510>
+response = {'candidates': [[]]}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79FDA0>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+>           if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+               ^^^^^^^^^^^^^
+E           AttributeError: 'list' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:82: AttributeError
+_ test_gemini_malformed_provider_containers_return_format_error[string-candidate] _
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79F110>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B79FFE0>
+response = {'candidates': ['unexpected']}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79F110>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+>           if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+               ^^^^^^^^^^^^^
+E           AttributeError: 'str' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:82: AttributeError
+__ test_gemini_malformed_provider_containers_return_format_error[null-usage] __
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79F350>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B79EC90>
+response = {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [{'text': '{"done": true}'}]}}], 'usageMetadata': None}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79F350>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+            if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+            parts=candidate['content']['parts']
+            if not isinstance(parts,list) or len(parts)!=1 or not isinstance(parts[0],dict) or not set(parts[0]).issubset({'text','thoughtSignature'}) or 'text' not in parts[0] or not isinstance(parts[0]['text'],str):raise OperatorError('MODEL_FORMAT','Gemini must return one JSON text part without a reasoning trace.')
+            if 'thoughtSignature' in parts[0] and not isinstance(parts[0]['thoughtSignature'],str):raise OperatorError('MODEL_FORMAT','Gemini returned an invalid opaque signature.')
+            proposal=validate_proposal(_json(parts[0]['text']))
+            usage=response.get('usageMetadata',{});safe_usage={}
+            for source,target in [('promptTokenCount','prompt_tokens'),('candidatesTokenCount','completion_tokens'),('totalTokenCount','total_tokens')]:
+>               value=usage.get(source)
+                      ^^^^^^^^^
+E               AttributeError: 'NoneType' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:89: AttributeError
+_ test_gemini_malformed_provider_containers_return_format_error[array-usage] __
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B378920>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B378B90>
+response = {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [{'text': '{"done": true}'}]}}], 'usageMetadata': []}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B378920>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+            if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+            parts=candidate['content']['parts']
+            if not isinstance(parts,list) or len(parts)!=1 or not isinstance(parts[0],dict) or not set(parts[0]).issubset({'text','thoughtSignature'}) or 'text' not in parts[0] or not isinstance(parts[0]['text'],str):raise OperatorError('MODEL_FORMAT','Gemini must return one JSON text part without a reasoning trace.')
+            if 'thoughtSignature' in parts[0] and not isinstance(parts[0]['thoughtSignature'],str):raise OperatorError('MODEL_FORMAT','Gemini returned an invalid opaque signature.')
+            proposal=validate_proposal(_json(parts[0]['text']))
+            usage=response.get('usageMetadata',{});safe_usage={}
+            for source,target in [('promptTokenCount','prompt_tokens'),('candidatesTokenCount','completion_tokens'),('totalTokenCount','total_tokens')]:
+>               value=usage.get(source)
+                      ^^^^^^^^^
+E               AttributeError: 'list' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:89: AttributeError
+_ test_gemini_malformed_provider_containers_return_format_error[number-usage] _
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79F1D0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B79E630>
+response = {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [{'text': '{"done": true}'}]}}], 'usageMetadata': 42}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79F1D0>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+            if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+            parts=candidate['content']['parts']
+            if not isinstance(parts,list) or len(parts)!=1 or not isinstance(parts[0],dict) or not set(parts[0]).issubset({'text','thoughtSignature'}) or 'text' not in parts[0] or not isinstance(parts[0]['text'],str):raise OperatorError('MODEL_FORMAT','Gemini must return one JSON text part without a reasoning trace.')
+            if 'thoughtSignature' in parts[0] and not isinstance(parts[0]['thoughtSignature'],str):raise OperatorError('MODEL_FORMAT','Gemini returned an invalid opaque signature.')
+            proposal=validate_proposal(_json(parts[0]['text']))
+            usage=response.get('usageMetadata',{});safe_usage={}
+            for source,target in [('promptTokenCount','prompt_tokens'),('candidatesTokenCount','completion_tokens'),('totalTokenCount','total_tokens')]:
+>               value=usage.get(source)
+                      ^^^^^^^^^
+E               AttributeError: 'int' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:89: AttributeError
+_ test_gemini_malformed_provider_containers_return_format_error[string-usage] _
+
+client = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79E5D0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD9B79EE70>
+response = {'candidates': [{'finishReason': 'STOP', 'content': {'parts': [{'text': '{"done": true}'}]}}], 'usageMetadata': 'unexpected'}
+
+    @pytest.mark.parametrize(
+        "response",
+        [
+            {"candidates": [None]},
+            {"candidates": [[]]},
+            {"candidates": ["unexpected"]},
+            {"candidates": [{"finishReason": "STOP", "content": None}]},
+            {"candidates": [{"finishReason": "STOP", "content": []}]},
+            {**reply({"done": True}), "usageMetadata": None},
+            {**reply({"done": True}), "usageMetadata": []},
+            {**reply({"done": True}), "usageMetadata": 42},
+            {**reply({"done": True}), "usageMetadata": "unexpected"},
+        ],
+        ids=[
+            "null-candidate", "array-candidate", "string-candidate",
+            "null-content", "array-content", "null-usage",
+            "array-usage", "number-usage", "string-usage",
+        ],
+    )
+    def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+        """Malformed provider envelopes never escape as unexpected Python exceptions."""
+        monkeypatch.setattr(client, "_request", lambda *_: response)
+    
+        with pytest.raises(OperatorError) as caught:
+>           client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+backend\tests\test_gemini_operator.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <aegis.gemini_operator_client.GeminiOperatorClient object at 0x000001AD9B79E5D0>
+messages = [{'role': 'user', 'content': 'Synthetic test input'}], timeout = 30
+
+    def propose(self,messages,timeout=30):
+        if not isinstance(messages,list) or not messages or len(messages)>64:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its bounded message count.')
+        if any(not isinstance(m,dict) or set(m)!={'role','content'} or m['role'] not in {'system','user','assistant'} or not isinstance(m['content'],str) for m in messages):raise OperatorError('MODEL_INPUT_LIMIT','Unsupported model conversation shape.')
+        if sum(len(m['content']) for m in messages)>self.limits['max_input_characters']:raise OperatorError('MODEL_INPUT_LIMIT','The model conversation exceeds its character limit.')
+        # The transport schema is a documented subset; the authoritative strict
+        # registry validator is always applied again to the generated JSON.
+        schema=proposal_schema()
+        def compatible(value):
+            if isinstance(value,list):return [compatible(v) for v in value]
+            if not isinstance(value,dict):return value
+            out={('anyOf' if k=='oneOf' else k):compatible(v) for k,v in value.items() if k not in {'title','$schema'}}
+            if 'const' in out:
+                constant=out.pop('const');out['enum']=[constant]
+                if 'type' not in out:out['type']='boolean' if isinstance(constant,bool) else 'string'
+            return out
+        schema=compatible(schema)
+        body={'systemInstruction':{'parts':[{'text':'\n'.join(m['content'] for m in messages if m['role']=='system')}]},'contents':[{'role':'model' if m['role']=='assistant' else 'user','parts':[{'text':m['content']}]} for m in messages if m['role']!='system'],'generationConfig':{'temperature':0,'maxOutputTokens':256,'responseMimeType':'application/json','responseJsonSchema':schema}}
+        start=time.perf_counter_ns();response=self._request(body,timeout);elapsed=(time.perf_counter_ns()-start)/1e6
+        try:
+            if not isinstance(response,dict):raise ValueError('response')
+            candidates=response['candidates']
+            if not isinstance(candidates,list) or len(candidates)!=1:raise ValueError('candidates')
+            candidate=candidates[0]
+            if candidate.get('finishReason')!='STOP':raise OperatorError('MODEL_TRUNCATED','Gemini did not finish a bounded JSON proposal.')
+            parts=candidate['content']['parts']
+            if not isinstance(parts,list) or len(parts)!=1 or not isinstance(parts[0],dict) or not set(parts[0]).issubset({'text','thoughtSignature'}) or 'text' not in parts[0] or not isinstance(parts[0]['text'],str):raise OperatorError('MODEL_FORMAT','Gemini must return one JSON text part without a reasoning trace.')
+            if 'thoughtSignature' in parts[0] and not isinstance(parts[0]['thoughtSignature'],str):raise OperatorError('MODEL_FORMAT','Gemini returned an invalid opaque signature.')
+            proposal=validate_proposal(_json(parts[0]['text']))
+            usage=response.get('usageMetadata',{});safe_usage={}
+            for source,target in [('promptTokenCount','prompt_tokens'),('candidatesTokenCount','completion_tokens'),('totalTokenCount','total_tokens')]:
+>               value=usage.get(source)
+                      ^^^^^^^^^
+E               AttributeError: 'str' object has no attribute 'get'
+
+backend\aegis\gemini_operator_client.py:89: AttributeError
+=========================== short test summary info ===========================
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[null-candidate]
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[array-candidate]
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[string-candidate]
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[null-usage]
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[array-usage]
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[number-usage]
+FAILED backend/tests/test_gemini_operator.py::test_gemini_malformed_provider_containers_return_format_error[string-usage]
+7 failed, 2 passed, 12 deselected in 0.27s

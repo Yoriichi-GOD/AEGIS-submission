@@ -91,3 +91,33 @@ def test_gemini_opaque_signature_is_discarded_and_thought_parts_rejected(client,
     assert result['proposal']=={'done':True} and 'opaque-provider-signature' not in json.dumps(result)
     response['candidates'][0]['content']['parts'][0]['thought']=True
     with pytest.raises(OperatorError):client.propose([{'role':'user','content':'test'}])
+
+
+@pytest.mark.parametrize(
+    "response",
+    [
+        {"candidates": [None]},
+        {"candidates": [[]]},
+        {"candidates": ["unexpected"]},
+        {"candidates": [{"finishReason": "STOP", "content": None}]},
+        {"candidates": [{"finishReason": "STOP", "content": []}]},
+        {**reply({"done": True}), "usageMetadata": None},
+        {**reply({"done": True}), "usageMetadata": []},
+        {**reply({"done": True}), "usageMetadata": 42},
+        {**reply({"done": True}), "usageMetadata": "unexpected"},
+    ],
+    ids=[
+        "null-candidate", "array-candidate", "string-candidate",
+        "null-content", "array-content", "null-usage",
+        "array-usage", "number-usage", "string-usage",
+    ],
+)
+def test_gemini_malformed_provider_containers_return_format_error(client, monkeypatch, response):
+    """Malformed provider envelopes never escape as unexpected Python exceptions."""
+    monkeypatch.setattr(client, "_request", lambda *_: response)
+
+    with pytest.raises(OperatorError) as caught:
+        client.propose([{"role": "user", "content": "Synthetic test input"}])
+
+    assert caught.value.code == "MODEL_FORMAT"
+    assert "test-only-key" not in str(caught.value)

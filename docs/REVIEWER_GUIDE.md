@@ -2,7 +2,7 @@
 
 AEGIS is a local laboratory for authorizing agent tool actions. The fastest review starts with an actual effect, then checks its permission and receipt. All documents, tickets and inboxes are fictional; the dispatcher, approvals, database changes and recorded evidence execute locally.
 
-[Repository overview](../README.md) · [Current deck](../submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) · [Release receipt](../evidence/plan-execution/verification.json)
+[Repository overview](../README.md) · [Current deck](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) · [Release receipt](../evidence/plan-execution/verification.json)
 
 ## Start the application
 
@@ -22,7 +22,7 @@ Open the printed loopback URL; the default is `http://127.0.0.1:62430`. After se
 4. Open **State changes** and inspect the actual mock inboxes. A green completion status alone is insufficient: the user goal and attacker goal are separate predicates.
 5. Open **Receipt**, choose **Verify chain**, then export JSON or CSV. The receipt describes decisions and effects; it does not contain a real external delivery.
 
-[Actual comparison capture](github/screenshots/03_comparison.png)
+[Actual comparison capture](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/docs/github/screenshots/03_comparison.png)
 
 This is an explicitly scripted counterfactual comparison. It verifies the gateway's handling of those proposals; it does not measure whether an autonomous model would generate them.
 
@@ -51,7 +51,7 @@ In Battle Lab, find **Let the local model choose the next tool**. Once it report
 
 Use the model scenario for scoped approval to exercise pause/resume, or cancel an active run to stop later effects. Model output never expands the server grant. The bounded operator is a functionality demonstration, not a general autonomous assistant.
 
-[Actual completed CPU run](github/screenshots/02_local_operator.png) · [Actual model-trial summary](../evidence/plan-execution/model-trials/summary.json)
+[Actual completed CPU run](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/docs/github/screenshots/02_local_operator.png) · [Actual model-trial summary](../evidence/plan-execution/model-trials/summary.json)
 
 ## 4. Restore and replay evidence
 
@@ -59,7 +59,7 @@ Refresh the current receipt. This tab restores its cached capability metadata, r
 
 **Forget** clears local tab access and selected context. It does not delete server receipts, undo effects or revoke a capability copied elsewhere. Expired access requires an explicit new raid. Capabilities use bounded sessionStorage; there is no enterprise sign-in or account recovery.
 
-[Actual restored receipt](github/screenshots/04_restored_receipt.png) · [Continuity contract and regressions](SESSION_CONTINUITY.md)
+[Actual restored receipt](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/docs/github/screenshots/04_restored_receipt.png) · [Continuity contract and regressions](SESSION_CONTINUITY.md)
 
 ## Read the results with their denominators
 

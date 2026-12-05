@@ -32,7 +32,7 @@ The second review accepted the overall narrative but requested two corrections: 
 - Calibration rejected; official AgentDojo clean utility 0/4; planned attack subset not run. No external attack score, adoption, time saving, novelty, competitor superiority or contest outcome is invented.
 - This change touches documentation and submission assets. The prior software release’s 123 backend/49 frontend results remain a dated receipt; they are not represented as rerun for this presentation-only update.
 
-[Final editable deck](../submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) · [PDF](../submission/AEGIS_Desi_Ghee_Judge_Ready.pdf) · [Talk track and questions](../submission/AEGIS_JUDGE_TALK_TRACK.md) · [Final render/readback](../evidence/github-pitch/iteration2) · [Claim checks](../evidence/github-pitch/verification.json)
+[Final editable deck](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pptx) · [PDF](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_Desi_Ghee_Judge_Ready.pdf) · [Talk track and questions](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/submission/AEGIS_JUDGE_TALK_TRACK.md) · [Final render/readback](https://github.com/Yoriichi-GOD/AEGIS/tree/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/github-pitch/iteration2) · [Claim checks](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/github-pitch/verification.json)
 
 ## Closure
 

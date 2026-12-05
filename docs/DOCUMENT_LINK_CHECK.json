@@ -1,0 +1,26 @@
+{
+  "schema_version": "1",
+  "scope": [
+    "README.md",
+    "docs/**/*.md"
+  ],
+  "documents_checked": 46,
+  "broken_local_links": 0,
+  "problems": [],
+  "external_urls_fetched": 0,
+  "checked_at_utc": "2026-12-05T04:02:08.541149+00:00",
+  "baseline_broken_local_links": 52,
+  "archival_links_repaired": 52,
+  "archive_revision": "a7a8115b7b8e9d5710252f3177e47b82be368082",
+  "archive_path_check": "git ls-tree -r --name-only at the recorded public original revision; every target is a tracked file or directory prefix",
+  "focused_regression_command": "python -m pytest backend/tests/test_document_links.py -q -p no:cacheprovider",
+  "focused_regressions": {
+    "passed": 5,
+    "failed": 0,
+    "elapsed_seconds_reported_by_pytest": 0.16
+  },
+  "limits": [
+    "External HTTP URLs were not fetched by the offline checker.",
+    "This check verifies documentation target integrity, not execution of archived release claims."
+  ]
+}

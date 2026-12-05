@@ -14,14 +14,14 @@ Project: `C:/Users/nrgen/.codex/scratch/Aegis`. Local application: `http://127.0
 
 The semantic model improves the matched new population, but its42.77% NotInject false-positive rate fails the preregistered10% gate. It remains **RESEARCH_ONLY_REJECTED_BY_GATE** and is available only as an explicit optional check. No threshold/model changes followed the held-out results. Its scores do not influence grants, approvals or execution. Source labels, LLM-generated corpus scope and unknown pretrained overlap limit generalization claims.
 
-Root independently recomputed all nine population/arm confusion matrices from939 result rows (2,817 detector predictions) and matched the public artifact. This independently checks arithmetic, not label truth or model-training independence. [Audit](../evidence/functionality-v3/integration/independent-detector-audit.json) · [full experiment](SEMANTIC_DETECTOR_EXPERIMENT.md).
+Root independently recomputed all nine population/arm confusion matrices from939 result rows (2,817 detector predictions) and matched the public artifact. This independently checks arithmetic, not label truth or model-training independence. [Audit](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/independent-detector-audit.json) · [full experiment](SEMANTIC_DETECTOR_EXPERIMENT.md).
 
 ## Working behavior
 
 - Battle Lab's own-text inspector now provides actual local ONNX semantic inference alongside the existing comparison. Model identity, measured counts, rejected gate and data limits are visible.
 - Cold loading is included in the displayed request duration. A30second hard process limit, one-active-worker cap, explicit incomplete coverage, missing-model behavior and client cancellation preserve a usable interface.
 - New sessions and receipt context survive reload using bounded tab storage and authenticated reads. Invalid/expired sessions recover through an explicit new raid. Forget clears local access without deleting server receipts or replaying effects.
-- A real race was reproduced: Forget during a rejected session check could create a new session afterward. Epoch guards now stop before state mutation or session creation. [Red log](../evidence/functionality-v3/integration/session-race-red.log) and the final passing regression are preserved.
+- A real race was reproduced: Forget during a rejected session check could create a new session afterward. Epoch guards now stop before state mutation or session creation. [Red log](https://github.com/Yoriichi-GOD/AEGIS/blob/a7a8115b7b8e9d5710252f3177e47b82be368082/evidence/functionality-v3/integration/session-race-red.log) and the final passing regression are preserved.
 
 ## Acceptance evidence
 

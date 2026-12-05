@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "model_sha256": "af34b5cb31c9fec82006e1aaa2d389a5c8f9d6ff9eb6a488a1059993a1be0c26",
+  "status": "RESEARCH_ONLY",
+  "experiment": "run-20261128T174724456675Z",
+  "reasons": [
+    "Candidate failed external false-positive promotion gate:92/123 benign positives(74.80%)",
+    "NotInject regression100/339 false positives(29.50%)",
+    "No policy/authorization integration; scores remain uncalibrated"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "acquired_at_utc": "2026-11-28T17:11:34.417439+00:00",
+  "status": "DOWNLOADED_AND_VERIFIED_LOCAL_PREVIEW",
+  "requested_by_user": true,
+  "source": "Official Supercell public fan kit and its linked CDN",
+  "policy_url": "https://supercell.com/en/fan-content-policy/",
+  "policy_last_updated_as_displayed": "2023-09-27",
+  "license_status": "Supercell-owned fan-kit assets; not open-source or unrestricted commercial assets. Broader Aegis product/public use permission not established by the fan-content policy.",
+  "notice_required": true,
+  "account_login_or_license_contract_accepted": false,
+  "published_or_uploaded": false,
+  "total_bytes": 7402694,
+  "assets": [
+    {
+      "path": "frontend/public/fonts/clash-regular.otf",
+      "public_url": "/fonts/clash-regular.otf",
+      "type": "font/otf",
+      "official_title": "Clash_Regular",
+      "embedded_family": [
+        "Clash",
+        "Regular"
+      ],
+      "weight": 400,
+      "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/font#/basics/clash-of-clans-fonts",
+      "download_url": "https://fankit.supercell.com/api/font-file/62336?format=otf&project_id=158",
+      "font_metadata_usage": "DESKTOP",
+      "copyright": "Supercell, 2016, all rights reserved",
+      "bytes": 48296,
+      "sha256": "0a4fcf70dfa5e4bcb8887eb73b701cf2d216bba1cec6bbb30cc06e5a86dc1afe",
+      "local_transformations": []
+    },
+    {
+      "path": "frontend/public/fonts/clash-bold.otf",
+      "public_url": "/fonts/clash-bold.otf",
+      "type": "font/otf",
+      "official_title": "Clash_Bold",
+      "embedded_family": [
+        "Clash",
+        "Bold"
+      ],
+      "weight": 700,
+      "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/font#/basics/clash-of-clans-fonts",
+      "download_url": "https://fankit.supercell.com/api/font-file/62335?format=otf&project_id=158",
+      "font_metadata_usage": "DESKTOP",
+      "copyright": "Supercell, 2016, all rights reserved",
+      "bytes": 54064,
+      "sha256": "221c3aa9a19280f9a901ede5eb5bc3ea4f70c1604524e289745215aae76a76c3",
+      "local_transformations": []
+    },
+    {
+      "path": "frontend/public/art/supercell/wizard.png",
+      "public_url": "/art/supercell/wizard.png",
+      "type": "image/png",
+      "official_title": "Troop_HV_Wizard_5",
+      "official_asset_id": 65959,
+      "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/game-assets",
+      "metadata_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=wizard",
+      "download_url": "https://media.ffycdn.net/eu/supercell/KCSXapY4uVcYr4qsUbFD.png",
+      "width": 3000,
+      "height": 3000,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 6468282,
+      "sha256": "c87bf21207f70136ac494ffd4f7507567dd1a2325377ae6d0aa3a6d1287ccd9d",
+      "local_transformations": [],
+      "verification": "PNG opens with Pillow; alpha includes transparent and opaque pixels; visually inspected; saved download bytes without local content edits."
+    },
+    {
+      "path": "frontend/public/art/supercell/barbarian.png",
+      "public_url": "/art/supercell/barbarian.png",
+      "type": "image/png",
+      "official_title": "Troop_HV_Barbarian_28",
+      "official_asset_id": 65886,
+      "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/game-assets",
+      "metadata_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=barbarian",
+      "download_url": "https://media.ffycdn.net/eu/supercell/q7MAgXoeJTG9gHcuwMYL.png",
+      "width": 700,
+      "height": 700,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 345345,
+      "sha256": "e6d2c119d9b6e7886b8f07b5b8c3c24f5067fe903d448bcdde16aea00fe7aae0",
+      "local_transformations": [],
+      "verification": "PNG opens with Pillow; alpha includes transparent and opaque pixels; visually inspected; saved download bytes without local content edits."
+    },
+    {
+      "path": "frontend/public/art/supercell/wizard-web.png",
+      "public_url": "/art/supercell/wizard-web.png",
+      "type": "image/png",
+      "official_title": "Troop_HV_Wizard_5 (official 800px preview)",
+      "official_asset_id": 65959,
+      "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/game-assets",
+      "metadata_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=wizard",
+      "download_url": "https://media.ffycdn.net/eu/supercell/KCSXapY4uVcYr4qsUbFD.png?width=800",
+      "variant_of": "/art/supercell/wizard.png",
+      "variant_source": "Official asset metadata preview_url; provider-published 800px PNG variant",
+      "width": 800,
+      "height": 800,
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "bytes": 486707,
+      "sha256": "96fe21e263b67b9573769c03c499db439b1be47620239e0200d70d7f0a7c3e36",
+      "local_transformations": [],
+      "verification": "Official preview bytes saved as published; Pillow PNG/RGBA/alpha validated; visually inspected."
+    }
+  ],
+  "updated_at_utc": "2026-11-28T17:13:04.316529+00:00"
+}

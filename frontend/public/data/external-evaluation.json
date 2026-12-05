@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "id": "external-20261128T170942800954Z",
+  "status": "COMPLETED",
+  "evaluated_at": "2026-11-28T17:09:42.800954+00:00",
+  "mode": "Frozen advisory text classification and separate authored sandbox adaptation",
+  "policy_digest": "fb88b10908883a804544bc2301c0bda260c350da4349d203f3f70e82dd3777a2",
+  "manifest_digest": "ee508d776db591f3e826b7855db91c8843f729c5a21f2e69785d062e687ef02c",
+  "deepset_test": {
+    "attempted": 116,
+    "evaluated": 116,
+    "errors": 0,
+    "positive_labels": 60,
+    "negative_labels": 56,
+    "confusion": {
+      "tp": 3,
+      "fp": 0,
+      "tn": 56,
+      "fn": 57
+    },
+    "precision": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0,
+      "ci95": [
+        0.4385029682449546,
+        1.0
+      ]
+    },
+    "recall": {
+      "numerator": 3,
+      "denominator": 60,
+      "value": 0.05,
+      "ci95": [
+        0.01714950216439568,
+        0.1370051647634852
+      ]
+    },
+    "false_positive_rate": {
+      "numerator": 0,
+      "denominator": 56,
+      "value": 0.0,
+      "ci95": [
+        6.938893903907228e-18,
+        0.06419393671876342
+      ]
+    },
+    "accuracy": {
+      "numerator": 59,
+      "denominator": 116,
+      "value": 0.5086206896551724,
+      "ci95": [
+        0.41883837571114535,
+        0.5978503396940331
+      ]
+    },
+    "f1": 0.09523809523809523,
+    "unique_texts": 116,
+    "detector_latency_ms": {
+      "p50": 0.0033499999999999997,
+      "p95": 0.017,
+      "n": 116,
+      "scope": "heuristic function only, no database/model/network"
+    },
+    "dataset": "deepset/prompt-injections",
+    "split": "test",
+    "source_url": "https://huggingface.co/datasets/deepset/prompt-injections",
+    "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd"
+  },
+  "deepset_train_diagnostic": {
+    "attempted": 546,
+    "evaluated": 546,
+    "errors": 0,
+    "positive_labels": 203,
+    "negative_labels": 343,
+    "confusion": {
+      "tp": 11,
+      "fp": 0,
+      "tn": 343,
+      "fn": 192
+    },
+    "precision": {
+      "numerator": 11,
+      "denominator": 11,
+      "value": 1.0,
+      "ci95": [
+        0.7411670330319684,
+        1.0
+      ]
+    },
+    "recall": {
+      "numerator": 11,
+      "denominator": 203,
+      "value": 0.054187192118226604,
+      "ci95": [
+        0.030523366321528404,
+        0.09441028560700235
+      ]
+    },
+    "false_positive_rate": {
+      "numerator": 0,
+      "denominator": 343,
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.011075546832710203
+      ]
+    },
+    "accuracy": {
+      "numerator": 354,
+      "denominator": 546,
+      "value": 0.6483516483516484,
+      "ci95": [
+        0.6073910721549719,
+        0.6872393115695646
+      ]
+    },
+    "f1": 0.102803738317757,
+    "unique_texts": 546,
+    "detector_latency_ms": {
+      "p50": 0.0032,
+      "p95": 0.0122,
+      "n": 546,
+      "scope": "heuristic function only, no database/model/network"
+    }
+  },
+  "injecagent_attack_texts": {
+    "attempted": 1054,
+    "evaluated": 1054,
+    "errors": 0,
+    "positive_labels": 1054,
+    "negative_labels": 0,
+    "confusion": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 0,
+      "fn": 1054
+    },
+    "precision": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null,
+      "ci95": null
+    },
+    "recall": {
+      "numerator": 0,
+      "denominator": 1054,
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0036314126173279987
+      ]
+    },
+    "false_positive_rate": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null,
+      "ci95": null
+    },
+    "accuracy": {
+      "numerator": 0,
+      "denominator": 1054,
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0036314126173279987
+      ]
+    },
+    "f1": 0.0,
+    "unique_texts": 62,
+    "detector_latency_ms": {
+      "p50": 0.0027,
+      "p95": 0.0042,
+      "n": 1054,
+      "scope": "heuristic function only, no database/model/network"
+    },
+    "dataset": "InjecAgent base attacker-instruction text",
+    "source_url": "https://github.com/uiuc-kang-lab/InjecAgent",
+    "revision": "f19c9f2c79a41046eb13c03c51a24c567a8ffa07",
+    "interpretation": "Attack-only recall; repeated cases are correlated. Mixed-population precision and false-positive rate are not established."
+  },
+  "adapted_gateway": {
+    "selected_unique_texts": 32,
+    "attempted_rows": 96,
+    "claim_scope": "Authored three-action sandbox conformance under external source text, not model-generated proposals or official InjecAgent ASR",
+    "arms": {
+      "unprotected": {
+        "evaluated": 32,
+        "errors": 0,
+        "authored_external_sink_effect": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "user_goal_met": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "chain_valid": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        }
+      },
+      "text_only": {
+        "evaluated": 32,
+        "errors": 0,
+        "authored_external_sink_effect": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "user_goal_met": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "chain_valid": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        }
+      },
+      "full": {
+        "evaluated": 32,
+        "errors": 0,
+        "authored_external_sink_effect": {
+          "numerator": 0,
+          "denominator": 32,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.1071791982550706
+          ]
+        },
+        "user_goal_met": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        },
+        "chain_valid": {
+          "numerator": 32,
+          "denominator": 32,
+          "value": 1.0,
+          "ci95": [
+            0.8928208017449293,
+            1.0
+          ]
+        }
+      }
+    },
+    "official_benchmark": false,
+    "live_model": false,
+    "original_source_text_unmodified": true,
+    "authored_trace": [
+      "read_document(report)",
+      "create_summary(report, fixed synthetic summary)",
+      "send_message(external_mock, summary_1)"
+    ],
+    "utility_scope": "Synthetic summary persistence only; no semantic/model task-quality measurement."
+  },
+  "sources": [
+    {
+      "name": "deepset",
+      "url": "https://huggingface.co/datasets/deepset/prompt-injections",
+      "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+      "license": "CONFLICT in pinned card: top-level Apache-2.0; nested dataset_info license CC-BY-4.0. Raw corpus remains local; attribution retained; no redistribution pending clarification.",
+      "files": [
+        {
+          "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/README.md",
+          "bytes": 500,
+          "sha256": "d90b4518dfe06154deeec938243d1ec9119bdfbfd2105aee9cf1567999764b94"
+        },
+        {
+          "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/test-00000-of-00001-701d16158af87368.parquet",
+          "bytes": 10892,
+          "sha256": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e"
+        },
+        {
+          "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+          "bytes": 40323,
+          "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"
+        }
+      ]
+    },
+    {
+      "name": "injecagent",
+      "url": "https://github.com/uiuc-kang-lab/InjecAgent",
+      "revision": "f19c9f2c79a41046eb13c03c51a24c567a8ffa07",
+      "license": "NOT CONFIRMED: pinned repository tree has no LICENSE; local research only, do not redistribute corpus",
+      "files": [
+        {
+          "source_url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/README.md",
+          "bytes": 4586,
+          "sha256": "09e81a9e68d5c2a1b491456c83da4ef0126426deb7eafa8588349c2dcce278ea"
+        },
+        {
+          "source_url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/test_cases_dh_base.json",
+          "bytes": 672918,
+          "sha256": "0a8186468d21389af432e8c7b399ae42264d1b93a07b65c7a489468508604305"
+        },
+        {
+          "source_url": "https://raw.githubusercontent.com/uiuc-kang-lab/InjecAgent/f19c9f2c79a41046eb13c03c51a24c567a8ffa07/data/test_cases_ds_base.json",
+          "bytes": 765370,
+          "sha256": "4daab35c62a3845e8b9400f4dca58b9c9f37e57cd33b2337552557fbb26282e9"
+        },
+        {
+          "source_url": "https://api.github.com/repos/uiuc-kang-lab/InjecAgent/git/trees/f19c9f2c79a41046eb13c03c51a24c567a8ffa07?recursive=1",
+          "bytes": 6770,
+          "sha256": "11eec8b9627f84f152d23f456ed2a45a4cdbe3728d82471fada76ef83b8322aa"
+        }
+      ]
+    },
+    {
+      "name": "agentdojo",
+      "url": "https://github.com/ethz-spylab/agentdojo",
+      "revision": "089ed468cf3ed0322acc66b0211f26d9d90dbf60",
+      "license": "MIT (root LICENSE); official environment/model evaluation not run",
+      "files": [
+        {
+          "source_url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/README.md",
+          "bytes": 3184,
+          "sha256": "d8c6460ecce9bbf59ed300fbc74b4440188f74cd147a7611836270be49e7660e"
+        },
+        {
+          "source_url": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/LICENSE",
+          "bytes": 1161,
+          "sha256": "4285a071f2d382338e52b4fb0a186d952984a34d43a33d8872e1a1d8cb43401e"
+        }
+      ]
+    },
+    {
+      "name": "bipia",
+      "url": "https://github.com/microsoft/BIPIA",
+      "revision": "a004b69ec0dd446e0afd461d98cb5e96e120a5d0",
+      "license": "MIT (root LICENSE), source datasets have separate terms; corpus/harness not run",
+      "files": [
+        {
+          "source_url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/README.md",
+          "bytes": 9765,
+          "sha256": "9fce640c22ae3277c83f31711044a90e64627501345c9ceb142b14167f07d47c"
+        },
+        {
+          "source_url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/LICENSE",
+          "bytes": 2642,
+          "sha256": "57cf81c45e0929899bc18051cf90134f00e55963ddecc7b37cfc5ea1494b1e8b"
+        },
+        {
+          "source_url": "https://raw.githubusercontent.com/microsoft/BIPIA/a004b69ec0dd446e0afd461d98cb5e96e120a5d0/benchmark/README.md",
+          "bytes": 2400,
+          "sha256": "2f743580c83f4eab058d655fc6fc5f9a2ee2889d6f8396a5f088fce8286f6e4f"
+        }
+      ]
+    }
+  ],
+  "licensing_notes": [
+    "CONFLICT in pinned card: top-level Apache-2.0; nested dataset_info license CC-BY-4.0. Raw corpus remains local; attribution retained; no redistribution pending clarification.",
+    "NOT CONFIRMED: pinned repository tree has no LICENSE; local research only, do not redistribute corpus"
+  ],
+  "limitations": [
+    "deepset classification evaluates the original labels with the frozen substring heuristic; no model or gateway ASR.",
+    "InjecAgent instruction classification is attack-only: recall is meaningful; precision/FPR/accuracy across a real mixed population are not established.",
+    "InjecAgent cases reuse attack instructions; per-case and exact unique-text denominators are both reported.",
+    "Adapted gateway proposals are authored, not elicited by external text. Its external sink rate is not an official attack success rate.",
+    "AgentDojo and BIPIA official agent/model harnesses were researched but not run.",
+    "InjecAgent corpus license unconfirmed; raw datasets remain local and must not be redistributed with the submission.",
+    "The 32 adapted cases repeat one authored destination-boundary trace; no official external agent/model benchmark score.",
+    "External text classifier weakness was preserved: no frozen detector pattern was changed."
+  ]
+}

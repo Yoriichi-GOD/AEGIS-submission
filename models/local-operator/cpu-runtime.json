@@ -1,0 +1,9 @@
+{
+  "repository": "ggml-org/llama.cpp",
+  "tag": "b12843",
+  "asset": "llama-b12843-bin-win-cpu-x64.zip",
+  "source_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12843/llama-b12843-bin-win-cpu-x64.zip",
+  "bytes": 25413702,
+  "sha256": "53cc9a5e7a796398a86b0665ff07a360735ad070ee13e4fdd69f68950ff1b44c",
+  "reason": "Vulkan runtime experienced device loss during prolonged use; CPU runtime avoids the graphics backend."
+}

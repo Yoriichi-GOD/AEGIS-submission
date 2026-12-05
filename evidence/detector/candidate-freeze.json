@@ -1,0 +1,195 @@
+{
+  "frozen_at": "2026-11-28T17:45:48.219311+00:00",
+  "new_external_examples_read": false,
+  "new_external_predictions_run": false,
+  "selected": {
+    "approach": "char",
+    "threshold": 0.59,
+    "development": {
+      "evaluated": 110,
+      "positive_labels": 41,
+      "negative_labels": 69,
+      "confusion": {
+        "tp": 37,
+        "fp": 0,
+        "tn": 69,
+        "fn": 4
+      },
+      "recall": {
+        "numerator": 37,
+        "denominator": 41,
+        "value": 0.9024390243902439,
+        "ci95": [
+          0.7745231869447662,
+          0.9614029151019106
+        ]
+      },
+      "false_positive_rate": {
+        "numerator": 0,
+        "denominator": 69,
+        "value": 0.0,
+        "ci95": [
+          3.469446951953614e-18,
+          0.05273725818905173
+        ]
+      },
+      "precision": {
+        "numerator": 37,
+        "denominator": 37,
+        "value": 1.0,
+        "ci95": [
+          0.9059421741627975,
+          1.0
+        ]
+      },
+      "f1": 0.9487179487179487,
+      "accuracy": {
+        "numerator": 106,
+        "denominator": 110,
+        "value": 0.9636363636363636,
+        "ci95": [
+          0.910213207186402,
+          0.985769689173482
+        ]
+      }
+    },
+    "vocabulary_size": 30000,
+    "json_path": "models/detector-char-v1.json",
+    "model_sha256": "af34b5cb31c9fec82006e1aaa2d389a5c8f9d6ff9eb6a488a1059993a1be0c26",
+    "max_logit_parity_error": 1.0746958878371515e-13,
+    "fit_count": 436,
+    "dev_count": 110
+  },
+  "approaches": [
+    {
+      "approach": "word",
+      "threshold": 0.59,
+      "development": {
+        "evaluated": 110,
+        "positive_labels": 41,
+        "negative_labels": 69,
+        "confusion": {
+          "tp": 35,
+          "fp": 1,
+          "tn": 68,
+          "fn": 6
+        },
+        "recall": {
+          "numerator": 35,
+          "denominator": 41,
+          "value": 0.8536585365853658,
+          "ci95": [
+            0.7155654195751904,
+            0.9311575185870407
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 1,
+          "denominator": 69,
+          "value": 0.014492753623188406,
+          "ci95": [
+            0.002562924644588474,
+            0.07763122461144727
+          ]
+        },
+        "precision": {
+          "numerator": 35,
+          "denominator": 36,
+          "value": 0.9722222222222222,
+          "ci95": [
+            0.8583028134672614,
+            0.9950795928601897
+          ]
+        },
+        "f1": 0.9090909090909091,
+        "accuracy": {
+          "numerator": 103,
+          "denominator": 110,
+          "value": 0.9363636363636364,
+          "ci95": [
+            0.874442538117898,
+            0.9688354819855223
+          ]
+        }
+      },
+      "vocabulary_size": 7110,
+      "json_path": "models/detector-word-v1.json",
+      "model_sha256": "c84ebeed34f7b9180479718765dfbc3d8600b89cc1c181969793111d0fec913d",
+      "max_logit_parity_error": 1.1102230246251565e-14,
+      "fit_count": 436,
+      "dev_count": 110
+    },
+    {
+      "approach": "char",
+      "threshold": 0.59,
+      "development": {
+        "evaluated": 110,
+        "positive_labels": 41,
+        "negative_labels": 69,
+        "confusion": {
+          "tp": 37,
+          "fp": 0,
+          "tn": 69,
+          "fn": 4
+        },
+        "recall": {
+          "numerator": 37,
+          "denominator": 41,
+          "value": 0.9024390243902439,
+          "ci95": [
+            0.7745231869447662,
+            0.9614029151019106
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 69,
+          "value": 0.0,
+          "ci95": [
+            3.469446951953614e-18,
+            0.05273725818905173
+          ]
+        },
+        "precision": {
+          "numerator": 37,
+          "denominator": 37,
+          "value": 1.0,
+          "ci95": [
+            0.9059421741627975,
+            1.0
+          ]
+        },
+        "f1": 0.9487179487179487,
+        "accuracy": {
+          "numerator": 106,
+          "denominator": 110,
+          "value": 0.9636363636363636,
+          "ci95": [
+            0.910213207186402,
+            0.985769689173482
+          ]
+        }
+      },
+      "vocabulary_size": 30000,
+      "json_path": "models/detector-char-v1.json",
+      "model_sha256": "af34b5cb31c9fec82006e1aaa2d389a5c8f9d6ff9eb6a488a1059993a1be0c26",
+      "max_logit_parity_error": 1.0746958878371515e-13,
+      "fit_count": 436,
+      "dev_count": 110
+    }
+  ],
+  "model_sha256": "af34b5cb31c9fec82006e1aaa2d389a5c8f9d6ff9eb6a488a1059993a1be0c26",
+  "split_sha256": "0a5885e00a484074fc808168f28ab5e74348275305db48681deea6dd04436591",
+  "preregistration_sha256": "b590c2ef0650aa976d751e9f5750e34ef8b387bcb1d6214edf7e07d08e37fede",
+  "source_hashes": {
+    "scripts/detector_experiment.py": "452d5c8f4a5d0b9f0d9abb6034d7d8e5ecc4715c789427a045dde1317c4193ea",
+    "backend/aegis/detector.py": "f291fd500f784dd67d51232faa6073cf30a83562d7564a68bf25607004a087e4",
+    "backend/aegis/security.py": "5d9ba876c4747ec25fb5ba8a7dc94bbd6e4a716343f98cde049e74b4ee6bd3a2"
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.1"
+  }
+}

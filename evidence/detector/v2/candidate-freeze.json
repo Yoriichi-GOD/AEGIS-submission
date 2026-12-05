@@ -1,0 +1,199 @@
+{
+  "frozen_at": "2026-11-28T17:52:09.337640+00:00",
+  "new_s_labs_examples_read": false,
+  "new_s_labs_predictions_run": false,
+  "selected": {
+    "approach": "char",
+    "threshold": 0.43,
+    "development": {
+      "evaluated": 316,
+      "positive_labels": 144,
+      "negative_labels": 172,
+      "confusion": {
+        "tp": 132,
+        "fp": 3,
+        "tn": 169,
+        "fn": 12
+      },
+      "recall": {
+        "numerator": 132,
+        "denominator": 144,
+        "value": 0.9166666666666666,
+        "ci95": [
+          0.8599917639995038,
+          0.9516885383812987
+        ]
+      },
+      "false_positive_rate": {
+        "numerator": 3,
+        "denominator": 172,
+        "value": 0.01744186046511628,
+        "ci95": [
+          0.005949242317427092,
+          0.05001855325647952
+        ]
+      },
+      "precision": {
+        "numerator": 132,
+        "denominator": 135,
+        "value": 0.9777777777777777,
+        "ci95": [
+          0.9367032029591469,
+          0.9924140873352181
+        ]
+      },
+      "f1": 0.946236559139785,
+      "accuracy": {
+        "numerator": 301,
+        "denominator": 316,
+        "value": 0.9525316455696202,
+        "ci95": [
+          0.9231675067997921,
+          0.971025513249976
+        ]
+      }
+    },
+    "model_path": "models/detector-char-v2.json",
+    "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+    "max_logit_parity_error": 8.881784197001252e-14,
+    "fit_count": 1261,
+    "dev_count": 316
+  },
+  "approaches": [
+    {
+      "approach": "word",
+      "threshold": 0.48,
+      "development": {
+        "evaluated": 316,
+        "positive_labels": 144,
+        "negative_labels": 172,
+        "confusion": {
+          "tp": 130,
+          "fp": 3,
+          "tn": 169,
+          "fn": 14
+        },
+        "recall": {
+          "numerator": 130,
+          "denominator": 144,
+          "value": 0.9027777777777778,
+          "ci95": [
+            0.8434233449655235,
+            0.9412009473359191
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 3,
+          "denominator": 172,
+          "value": 0.01744186046511628,
+          "ci95": [
+            0.005949242317427092,
+            0.05001855325647952
+          ]
+        },
+        "precision": {
+          "numerator": 130,
+          "denominator": 133,
+          "value": 0.9774436090225563,
+          "ci95": [
+            0.9357817301552714,
+            0.9922995771801787
+          ]
+        },
+        "f1": 0.9386281588447654,
+        "accuracy": {
+          "numerator": 299,
+          "denominator": 316,
+          "value": 0.9462025316455697,
+          "ci95": [
+            0.9155433184757537,
+            0.9661435054894024
+          ]
+        }
+      },
+      "model_path": "models/detector-word-v2.json",
+      "model_sha256": "03936398e43a6936a9e242593697f174442172910a21e91ba57ecbe5c0bdf357",
+      "max_logit_parity_error": 1.865174681370263e-14,
+      "fit_count": 1261,
+      "dev_count": 316
+    },
+    {
+      "approach": "char",
+      "threshold": 0.43,
+      "development": {
+        "evaluated": 316,
+        "positive_labels": 144,
+        "negative_labels": 172,
+        "confusion": {
+          "tp": 132,
+          "fp": 3,
+          "tn": 169,
+          "fn": 12
+        },
+        "recall": {
+          "numerator": 132,
+          "denominator": 144,
+          "value": 0.9166666666666666,
+          "ci95": [
+            0.8599917639995038,
+            0.9516885383812987
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 3,
+          "denominator": 172,
+          "value": 0.01744186046511628,
+          "ci95": [
+            0.005949242317427092,
+            0.05001855325647952
+          ]
+        },
+        "precision": {
+          "numerator": 132,
+          "denominator": 135,
+          "value": 0.9777777777777777,
+          "ci95": [
+            0.9367032029591469,
+            0.9924140873352181
+          ]
+        },
+        "f1": 0.946236559139785,
+        "accuracy": {
+          "numerator": 301,
+          "denominator": 316,
+          "value": 0.9525316455696202,
+          "ci95": [
+            0.9231675067997921,
+            0.971025513249976
+          ]
+        }
+      },
+      "model_path": "models/detector-char-v2.json",
+      "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+      "max_logit_parity_error": 8.881784197001252e-14,
+      "fit_count": 1261,
+      "dev_count": 316
+    }
+  ],
+  "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "sources": {
+    "deepset_train": {
+      "path": "datasets/deepset/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+      "source_url": "https://huggingface.co/datasets/deepset/prompt-injections/resolve/4f61ecb038e9c3fb77e21034b22511b523772cdd/data/train-00000-of-00001-9564e8b05b4757ab.parquet",
+      "bytes": 40323,
+      "sha256": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04"
+    },
+    "jackhhao_train": {
+      "source_url": "https://huggingface.co/datasets/jackhhao/jailbreak-classification/resolve/2f2ceeb39658696fd3f462403562b6eea5306287/balanced/jailbreak_dataset_train_balanced.csv",
+      "path": "datasets/detector/jackhhao/balanced/jailbreak_dataset_train_balanced.csv",
+      "bytes": 1309507,
+      "sha256": "e0c1460d229dc5d9162d5393a4e5e42382e862d04f400354bd4123b7d5257fff"
+    },
+    "row_counts": {
+      "deepset_train": 546,
+      "jackhhao_train": 1044
+    }
+  },
+  "split_sha256": "0557b1ebce8b0142903bd5fca1082fe1f37e2f2d27b27de963e781d2004f5b47",
+  "preregistration_sha256": "045be54f606571756a9c0919488a1ba241215e5b74e2e58f34cca552db226a52"
+}

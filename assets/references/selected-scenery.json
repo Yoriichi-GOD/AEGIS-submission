@@ -1,0 +1,28 @@
+[
+  {
+    "path": "assets/references/magic-home-village.png",
+    "url": "https://media.ffycdn.net/eu/supercell/r4ehxq7ugtSScf9cSWFw.png?width=1400",
+    "official_id": 66085,
+    "title": "Scenery_Ingame_Magic",
+    "dimensions": [
+      1400,
+      1085
+    ],
+    "bytes": 404073,
+    "sha256": "9e0266daebdea6cc3c54466d2b77e498f8b696f8183024a308647296a6619d29",
+    "use": "reference for new generated scenery, not served background"
+  },
+  {
+    "path": "assets/references/dark-ages-scenery.png",
+    "url": "https://media.ffycdn.net/eu/supercell/GibShtW4Krs9n7aGDpJr.png?width=800",
+    "official_id": 54342,
+    "title": "DarkAges_23_Scenery",
+    "dimensions": [
+      800,
+      890
+    ],
+    "bytes": 1150253,
+    "sha256": "b669f7de096eb476379663ab973e40e8722b86f719923e7099b6d0db5003560f",
+    "use": "reference for new generated scenery, not served background"
+  }
+]

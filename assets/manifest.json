@@ -1,0 +1,108 @@
+[
+  {
+    "filename": "frontend/public/art/archive.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "archive illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/barracks.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "barracks illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/citadel-map.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "citadel-map illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/council.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "council illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/crest.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "crest illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/gate.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "gate illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/keep.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "keep illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/tower.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "tower illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/training.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "training illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/vault.svg",
+    "source": "original code-native SVG",
+    "tool": "scripts/generate_svg.py",
+    "date": "2026-11-28",
+    "license": "MIT project license",
+    "alt": "vault illustration",
+    "intended_use": "Product identity; never software execution evidence"
+  },
+  {
+    "filename": "frontend/public/art/hero-citadel.webp",
+    "source": "original image_gen output",
+    "tool": "image_gen built-in",
+    "date": "2026-11-28",
+    "license": "Generated output; use subject to applicable OpenAI terms. No third-party game assets intentionally used.",
+    "alt": "Original sunlit stone citadel with teal shield over a floating grassy plateau",
+    "intended_use": "Landing illustration; not UI/execution evidence",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "bytes": 267134,
+    "sha256": "e59bde8301f00d37ed8b78f1d3fb02917b40ea31a17c2255b1ec8f1e03a213c5",
+    "packaging": "Lossy WebP encoding only; no content edits"
+  }
+]

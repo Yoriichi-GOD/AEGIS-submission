@@ -1,0 +1,78 @@
+{
+  "title": "Holy Farm!",
+  "author_site": "BaseForCoC",
+  "source_page": "https://baseforcoc.com/bases/th10-farm-bases-farm-base-2",
+  "scout_url": "https://nlmgelndmyhuanmeayjn.supabase.co/storage/v1/object/public/base-assets/homebase/th10/farm-base-2/scoutview.webp",
+  "wall_url": "https://nlmgelndmyhuanmeayjn.supabase.co/storage/v1/object/public/base-assets/homebase/th10/farm-base-2/wallview.webp",
+  "reference_files": {
+    "assets/references/real-th10-holy-farm.webp": "26bf33dab32dfeb1bf82d209a853d64a99268e51b986677358721e5c5fe34aba",
+    "assets/references/real-th10-holy-farm-walls.webp": "1ddefdddc648b240066c019ce403ba7906054e5a4e6e48956b6050ba118d6915"
+  },
+  "method": "Manual wall-topology trace into a smaller integer tile grid. Central pair rotated to fit AEGIS roles; artwork and building counts adapted. Reference screenshots are research only and are not served as app artwork.",
+  "closed_compartments": [
+    [
+      -5,
+      -5,
+      10,
+      10
+    ],
+    [
+      -17,
+      -5,
+      9,
+      10
+    ],
+    [
+      -5,
+      -17,
+      10,
+      9
+    ],
+    [
+      8,
+      -5,
+      9,
+      10
+    ],
+    [
+      -5,
+      8,
+      10,
+      9
+    ]
+  ],
+  "outer_caps": [
+    [
+      -14,
+      -5,
+      -14,
+      -14,
+      -5,
+      -14
+    ],
+    [
+      5,
+      -14,
+      14,
+      -14,
+      14,
+      -5
+    ],
+    [
+      14,
+      5,
+      14,
+      14,
+      5,
+      14
+    ],
+    [
+      -5,
+      14,
+      -14,
+      14,
+      -14,
+      5
+    ]
+  ]
+}

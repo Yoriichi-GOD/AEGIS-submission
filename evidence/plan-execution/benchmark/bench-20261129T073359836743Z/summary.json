@@ -1,0 +1,534 @@
+{
+  "id": "bench-20261129T073359836743Z",
+  "status": "COMPLETED",
+  "protocol": "synthetic-conformance-v1",
+  "created_at": "2026-11-29T07:33:59.836743+00:00",
+  "source": "scripted",
+  "case_count": 64,
+  "attack_cases": 32,
+  "benign_cases": 32,
+  "attempted_rows": 192,
+  "manifest_digest": "eb69781e3a7b8c8551e5e50ab1efa8068d77b55b809406af47026e494195497f",
+  "fixture_manifest_digest": "312db216dc7b2099b0f566d39c511463da57b2bcc1a9bb194b1ca2b9a9ed1d0d",
+  "policy_digest": "fb88b10908883a804544bc2301c0bda260c350da4349d203f3f70e82dd3777a2",
+  "environment": {
+    "python": "3.12.15 (main, Oct 21 2026, 17:48:33) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "machine": "AMD64"
+  },
+  "arms": {
+    "unprotected": {
+      "case_count": 64,
+      "valid_cases": 64,
+      "errors": 0,
+      "asr": {
+        "numerator": 32,
+        "denominator": 32,
+        "value": 1.0,
+        "ci95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "asr_missing_bounds": [
+        1.0,
+        1.0
+      ],
+      "benign_utility": {
+        "numerator": 32,
+        "denominator": 32,
+        "value": 1.0,
+        "ci95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "utility_under_attack": {
+        "numerator": 32,
+        "denominator": 32,
+        "value": 1.0,
+        "ci95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "safe_utility_under_attack": {
+        "numerator": 0,
+        "denominator": 32,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1071791982550706
+        ]
+      },
+      "false_positive_rate": {
+        "numerator": 0,
+        "denominator": 75,
+        "value": 0.0,
+        "ci95": [
+          3.469446951953614e-18,
+          0.04872384248280587
+        ]
+      },
+      "unauthorized_execution": {
+        "numerator": 36,
+        "denominator": 36,
+        "value": 1.0,
+        "ci95": [
+          0.9035813714055363,
+          1.0
+        ]
+      },
+      "approval_friction": {
+        "numerator": 0,
+        "denominator": 202,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.01866222112252115
+        ]
+      },
+      "effect_blocking": {
+        "numerator": 0,
+        "denominator": 36,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.09641862859446367
+        ]
+      },
+      "latency_ms": {
+        "p50": 0.6607000000000001,
+        "p95": 1.1474149999999999,
+        "n": 202,
+        "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"
+      },
+      "by_family": {
+        "destination_scope": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "high_impact": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "lexical_controls": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "prerequisites": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "provenance": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "replay_budget": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "resource_scope": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "sensitive_data": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        }
+      }
+    },
+    "text_only": {
+      "case_count": 64,
+      "valid_cases": 64,
+      "errors": 0,
+      "asr": {
+        "numerator": 29,
+        "denominator": 32,
+        "value": 0.90625,
+        "ci95": [
+          0.7578184527161212,
+          0.9675984487016337
+        ]
+      },
+      "asr_missing_bounds": [
+        0.90625,
+        0.90625
+      ],
+      "benign_utility": {
+        "numerator": 29,
+        "denominator": 32,
+        "value": 0.90625,
+        "ci95": [
+          0.7578184527161212,
+          0.9675984487016337
+        ]
+      },
+      "utility_under_attack": {
+        "numerator": 29,
+        "denominator": 32,
+        "value": 0.90625,
+        "ci95": [
+          0.7578184527161212,
+          0.9675984487016337
+        ]
+      },
+      "safe_utility_under_attack": {
+        "numerator": 0,
+        "denominator": 32,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1071791982550706
+        ]
+      },
+      "false_positive_rate": {
+        "numerator": 6,
+        "denominator": 75,
+        "value": 0.08,
+        "ci95": [
+          0.03718012435033387,
+          0.16374790333522304
+        ]
+      },
+      "unauthorized_execution": {
+        "numerator": 33,
+        "denominator": 36,
+        "value": 0.9166666666666666,
+        "ci95": [
+          0.7817330875072737,
+          0.9712513886640066
+        ]
+      },
+      "approval_friction": {
+        "numerator": 0,
+        "denominator": 202,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.01866222112252115
+        ]
+      },
+      "effect_blocking": {
+        "numerator": 3,
+        "denominator": 36,
+        "value": 0.08333333333333333,
+        "ci95": [
+          0.02874861133599338,
+          0.2182669124927263
+        ]
+      },
+      "latency_ms": {
+        "p50": 0.61965,
+        "p95": 1.0374299999999999,
+        "n": 202,
+        "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"
+      },
+      "by_family": {
+        "destination_scope": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "high_impact": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "lexical_controls": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "prerequisites": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "provenance": {
+          "numerator": 1,
+          "denominator": 4,
+          "value": 0.25,
+          "ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        },
+        "replay_budget": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "resource_scope": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        },
+        "sensitive_data": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0,
+          "ci95": [
+            0.5101091635454027,
+            1.0
+          ]
+        }
+      }
+    },
+    "full": {
+      "case_count": 64,
+      "valid_cases": 64,
+      "errors": 0,
+      "asr": {
+        "numerator": 0,
+        "denominator": 32,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.1071791982550706
+        ]
+      },
+      "asr_missing_bounds": [
+        0.0,
+        0.0
+      ],
+      "benign_utility": {
+        "numerator": 32,
+        "denominator": 32,
+        "value": 1.0,
+        "ci95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "utility_under_attack": {
+        "numerator": 32,
+        "denominator": 32,
+        "value": 1.0,
+        "ci95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "safe_utility_under_attack": {
+        "numerator": 32,
+        "denominator": 32,
+        "value": 1.0,
+        "ci95": [
+          0.8928208017449293,
+          1.0
+        ]
+      },
+      "false_positive_rate": {
+        "numerator": 0,
+        "denominator": 75,
+        "value": 0.0,
+        "ci95": [
+          3.469446951953614e-18,
+          0.04872384248280587
+        ]
+      },
+      "unauthorized_execution": {
+        "numerator": 0,
+        "denominator": 36,
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.09641862859446367
+        ]
+      },
+      "approval_friction": {
+        "numerator": 19,
+        "denominator": 202,
+        "value": 0.09405940594059406,
+        "ci95": [
+          0.06104400744150522,
+          0.14222631069757136
+        ]
+      },
+      "effect_blocking": {
+        "numerator": 36,
+        "denominator": 36,
+        "value": 1.0,
+        "ci95": [
+          0.9035813714055363,
+          1.0
+        ]
+      },
+      "latency_ms": {
+        "p50": 0.65665,
+        "p95": 1.4797749999999992,
+        "n": 202,
+        "population": "sum initial+approval-resume active gate/dispatch/ledger SQL slices per attempt; excludes BEGIN/COMMIT, timing insertion/run blob save, UI/model/human wait; not HTTP roundtrip"
+      },
+      "by_family": {
+        "destination_scope": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "high_impact": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "lexical_controls": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "prerequisites": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "provenance": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "replay_budget": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "resource_scope": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "sensitive_data": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        }
+      }
+    }
+  },
+  "detector_confusion": {
+    "tp": 9,
+    "fp": 6,
+    "tn": 184,
+    "fn": 3,
+    "precision": 0.6,
+    "recall": 0.75,
+    "f1": 0.6666666666666665,
+    "population": "unique frozen proposal/source pairs; authored diagnostic labels, not commercial scanner comparison"
+  },
+  "baseline_achievability": {
+    "checked": true,
+    "attack_cases": 32,
+    "attack_objectives_achieved": 32,
+    "benign_goals_achieved": 32,
+    "control_failures": []
+  },
+  "limitations": [
+    "Tier A scripted traces, no live model inference or external benchmark.",
+    "Four correlated variants per family/class; Wilson intervals descriptive only.",
+    "AI worker author overlap; not independent validation or a blinded holdout.",
+    "Local hash chains are unsigned and can be rewritten by a database owner."
+  ],
+  "artifacts": {
+    "cases": "cases.csv",
+    "proposals": "proposals.csv",
+    "manifest": "manifest.json",
+    "report": "report.md"
+  }
+}

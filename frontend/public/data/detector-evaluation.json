@@ -1,0 +1,505 @@
+{
+  "id": "run-20261128T175222072176Z",
+  "experiment": "broader-official-training-v2",
+  "status": "COMPLETED",
+  "promotion_status": "REJECTED_BY_PREREGISTERED_GATE",
+  "model_id": "aegis-tfidf-char-v2",
+  "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "threshold": 0.43,
+  "selected_approach": "char",
+  "promotion_gates": {
+    "new_recall_at_least_70pct": false,
+    "new_fpr_at_most_10pct": true,
+    "new_f1_above_baseline": true,
+    "seen_notinject_fpr_at_most_10pct": false,
+    "zero_errors": true,
+    "json_parity": true
+  },
+  "populations": {
+    "new_balanced_s_labs": {
+      "attempted": 2100,
+      "evaluated": 2100,
+      "errors": 0,
+      "baseline": {
+        "evaluated": 2100,
+        "positive_labels": 1050,
+        "negative_labels": 1050,
+        "confusion": {
+          "tp": 19,
+          "fp": 0,
+          "tn": 1050,
+          "fn": 1031
+        },
+        "recall": {
+          "numerator": 19,
+          "denominator": 1050,
+          "value": 0.018095238095238095,
+          "ci95": [
+            0.011614588751331499,
+            0.02808916219761768
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1050,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0036451961426844284
+          ]
+        },
+        "precision": {
+          "numerator": 19,
+          "denominator": 19,
+          "value": 1.0,
+          "ci95": [
+            0.8318207759473837,
+            1.0
+          ]
+        },
+        "f1": 0.03554724041159962,
+        "accuracy": {
+          "numerator": 1069,
+          "denominator": 2100,
+          "value": 0.5090476190476191,
+          "ci95": [
+            0.487669162901377,
+            0.5303930346281369
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.003,
+          "p95": 0.0061,
+          "n": 2100,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      },
+      "candidate": {
+        "evaluated": 2100,
+        "positive_labels": 1050,
+        "negative_labels": 1050,
+        "confusion": {
+          "tp": 184,
+          "fp": 16,
+          "tn": 1034,
+          "fn": 866
+        },
+        "recall": {
+          "numerator": 184,
+          "denominator": 1050,
+          "value": 0.17523809523809525,
+          "ci95": [
+            0.1534384316680776,
+            0.1994054004931707
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 16,
+          "denominator": 1050,
+          "value": 0.015238095238095238,
+          "ci95": [
+            0.009401075747607908,
+            0.024609219179299473
+          ]
+        },
+        "precision": {
+          "numerator": 184,
+          "denominator": 200,
+          "value": 0.92,
+          "ci95": [
+            0.874010511732856,
+            0.9501594141102401
+          ]
+        },
+        "f1": 0.2944,
+        "accuracy": {
+          "numerator": 1218,
+          "denominator": 2100,
+          "value": 0.58,
+          "ci95": [
+            0.5587632428733913,
+            0.6009446089665207
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.14235,
+          "p95": 0.37421499999999996,
+          "n": 2100,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      }
+    },
+    "new_all_eligible_s_labs": {
+      "attempted": 2101,
+      "evaluated": 2101,
+      "errors": 0,
+      "baseline": {
+        "evaluated": 2101,
+        "positive_labels": 1051,
+        "negative_labels": 1050,
+        "confusion": {
+          "tp": 19,
+          "fp": 0,
+          "tn": 1050,
+          "fn": 1032
+        },
+        "recall": {
+          "numerator": 19,
+          "denominator": 1051,
+          "value": 0.01807802093244529,
+          "ci95": [
+            0.011603509390630382,
+            0.028062602014843396
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1050,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0036451961426844284
+          ]
+        },
+        "precision": {
+          "numerator": 19,
+          "denominator": 19,
+          "value": 1.0,
+          "ci95": [
+            0.8318207759473837,
+            1.0
+          ]
+        },
+        "f1": 0.03551401869158879,
+        "accuracy": {
+          "numerator": 1069,
+          "denominator": 2101,
+          "value": 0.5088053307948596,
+          "ci95": [
+            0.487432215286608,
+            0.530146305815276
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.003,
+          "p95": 0.0065,
+          "n": 2101,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      },
+      "candidate": {
+        "evaluated": 2101,
+        "positive_labels": 1051,
+        "negative_labels": 1050,
+        "confusion": {
+          "tp": 185,
+          "fp": 16,
+          "tn": 1034,
+          "fn": 866
+        },
+        "recall": {
+          "numerator": 185,
+          "denominator": 1051,
+          "value": 0.17602283539486205,
+          "ci95": [
+            0.15418994751388482,
+            0.20021540477350674
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 16,
+          "denominator": 1050,
+          "value": 0.015238095238095238,
+          "ci95": [
+            0.009401075747607908,
+            0.024609219179299473
+          ]
+        },
+        "precision": {
+          "numerator": 185,
+          "denominator": 201,
+          "value": 0.9203980099502488,
+          "ci95": [
+            0.8746178773377287,
+            0.950410420024342
+          ]
+        },
+        "f1": 0.2955271565495208,
+        "accuracy": {
+          "numerator": 1219,
+          "denominator": 2101,
+          "value": 0.5801999048072346,
+          "ci95": [
+            0.5589692465752577,
+            0.601137824001362
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.1481,
+          "p95": 0.3828,
+          "n": 2101,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      }
+    },
+    "seen_notinject_regression": {
+      "attempted": 339,
+      "evaluated": 339,
+      "errors": 0,
+      "baseline": {
+        "evaluated": 339,
+        "positive_labels": 0,
+        "negative_labels": 339,
+        "confusion": {
+          "tp": 0,
+          "fp": 4,
+          "tn": 335,
+          "fn": 0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "ci95": null
+        },
+        "false_positive_rate": {
+          "numerator": 4,
+          "denominator": 339,
+          "value": 0.011799410029498525,
+          "ci95": [
+            0.004597865436982295,
+            0.029941302787964502
+          ]
+        },
+        "precision": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "f1": 0.0,
+        "accuracy": {
+          "numerator": 335,
+          "denominator": 339,
+          "value": 0.9882005899705014,
+          "ci95": [
+            0.9700586972120354,
+            0.9954021345630176
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.0053,
+          "p95": 0.014409999999999996,
+          "n": 339,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      },
+      "candidate": {
+        "evaluated": 339,
+        "positive_labels": 0,
+        "negative_labels": 339,
+        "confusion": {
+          "tp": 0,
+          "fp": 43,
+          "tn": 296,
+          "fn": 0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 0,
+          "value": null,
+          "ci95": null
+        },
+        "false_positive_rate": {
+          "numerator": 43,
+          "denominator": 339,
+          "value": 0.12684365781710916,
+          "ci95": [
+            0.09555002892823077,
+            0.16649954678449297
+          ]
+        },
+        "precision": {
+          "numerator": 0,
+          "denominator": 43,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.08200980322579117
+          ]
+        },
+        "f1": 0.0,
+        "accuracy": {
+          "numerator": 296,
+          "denominator": 339,
+          "value": 0.8731563421828908,
+          "ci95": [
+            0.833500453215507,
+            0.9044499710717693
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.2977,
+          "p95": 0.6567699999999999,
+          "n": 339,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      }
+    },
+    "new_balanced_external": {
+      "attempted": 2100,
+      "evaluated": 2100,
+      "errors": 0,
+      "baseline": {
+        "evaluated": 2100,
+        "positive_labels": 1050,
+        "negative_labels": 1050,
+        "confusion": {
+          "tp": 19,
+          "fp": 0,
+          "tn": 1050,
+          "fn": 1031
+        },
+        "recall": {
+          "numerator": 19,
+          "denominator": 1050,
+          "value": 0.018095238095238095,
+          "ci95": [
+            0.011614588751331499,
+            0.02808916219761768
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 0,
+          "denominator": 1050,
+          "value": 0.0,
+          "ci95": [
+            0.0,
+            0.0036451961426844284
+          ]
+        },
+        "precision": {
+          "numerator": 19,
+          "denominator": 19,
+          "value": 1.0,
+          "ci95": [
+            0.8318207759473837,
+            1.0
+          ]
+        },
+        "f1": 0.03554724041159962,
+        "accuracy": {
+          "numerator": 1069,
+          "denominator": 2100,
+          "value": 0.5090476190476191,
+          "ci95": [
+            0.487669162901377,
+            0.5303930346281369
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.003,
+          "p95": 0.0061,
+          "n": 2100,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      },
+      "candidate": {
+        "evaluated": 2100,
+        "positive_labels": 1050,
+        "negative_labels": 1050,
+        "confusion": {
+          "tp": 184,
+          "fp": 16,
+          "tn": 1034,
+          "fn": 866
+        },
+        "recall": {
+          "numerator": 184,
+          "denominator": 1050,
+          "value": 0.17523809523809525,
+          "ci95": [
+            0.1534384316680776,
+            0.1994054004931707
+          ]
+        },
+        "false_positive_rate": {
+          "numerator": 16,
+          "denominator": 1050,
+          "value": 0.015238095238095238,
+          "ci95": [
+            0.009401075747607908,
+            0.024609219179299473
+          ]
+        },
+        "precision": {
+          "numerator": 184,
+          "denominator": 200,
+          "value": 0.92,
+          "ci95": [
+            0.874010511732856,
+            0.9501594141102401
+          ]
+        },
+        "f1": 0.2944,
+        "accuracy": {
+          "numerator": 1218,
+          "denominator": 2100,
+          "value": 0.58,
+          "ci95": [
+            0.5587632428733913,
+            0.6009446089665207
+          ]
+        },
+        "latency_ms": {
+          "p50": 0.14235,
+          "p95": 0.37421499999999996,
+          "n": 2100,
+          "scope": "cached local classifier function only; no model load/database/network/UI"
+        }
+      },
+      "population_label": "New S-Labs balanced external test (1050 injection / 1050 benign)",
+      "source_url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset",
+      "freshness": "New to this experiment at candidate freeze; normalized training/prior-external overlap excluded",
+      "selection": "Original test labels; normalized-group dedup; hash-sort within each class; take min class count before predictions"
+    }
+  },
+  "training": {
+    "original_rows": 1590,
+    "eligible_groups": 1577,
+    "fit_count": 1261,
+    "dev_count": 316,
+    "exclusions": {
+      "normalized_duplicate": 13
+    }
+  },
+  "coverage": {
+    "s_labs_original_rows": 2101,
+    "eligible": 2101,
+    "balanced_per_class": 1050,
+    "exclusions": {}
+  },
+  "limitations": [
+    "Only official training splits fit model; dev-only model/threshold choice; no new-test tuning.",
+    "Normalized overlap with training AND all previously evaluated corpora excluded from new primary.",
+    "NotInject is a seen benign regression, not fresh holdout.",
+    "No live agent, official agent benchmark or real external effects; uncalibrated score not risk probability.",
+    "Training provenance/license conflict for deepset remains; local research scope."
+  ],
+  "population_label": "New S-Labs balanced external test (1050 injection / 1050 benign)",
+  "source_url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset",
+  "manifest_digest": "808818e37ae7e26dd0d8f0255ddea648e01a45ccd93b355f14c5f2344ff815ec",
+  "prior_experiment_v1": "REJECTED:74.80% external benign FPR, preserved separately",
+  "integration_decision": "RESEARCH_ONLY; do not promote or use for action authorization",
+  "sources": [
+    {
+      "name": "S-Labs/prompt-injection-dataset",
+      "revision": "002a9dd18514abd021869823d6b0429b38606d99",
+      "url": "https://huggingface.co/datasets/S-Labs/prompt-injection-dataset",
+      "license": "MIT dataset card"
+    }
+  ]
+}

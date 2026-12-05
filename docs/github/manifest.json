@@ -1,0 +1,40 @@
+{
+  "created_at_utc": "2026-11-29T08:08:12.2213081Z",
+  "scope": "Repository presentation assets; actual product captures copied unchanged from recorded local evidence.",
+  "banner": {
+    "path": "docs/github/brand-banner.svg",
+    "kind": "Original authored vector identity; not a product capture",
+    "external_assets": false
+  },
+  "screenshots": [
+    {
+      "path": "docs/github/screenshots/01_landing.png",
+      "source": "evidence/functionality/browser-final/landing-desktop.png",
+      "sha256": "e7c1b2ea9dcfa4645be11eb9cf36ee854464129130eba1a004027ad46bdbdcb9",
+      "byte_preserved": true,
+      "description": "Actual application landing. Illustrated sequence; no tools execute on entry."
+    },
+    {
+      "path": "docs/github/screenshots/02_local_operator.png",
+      "source": "evidence/plan-execution/cpu-browser-final/local-model-desktop.png",
+      "sha256": "73dfedd6cad9ab93cc06265c39bbfd09fa279673e4c2fd506fc422ca0617e70b",
+      "byte_preserved": true,
+      "description": "Actual completed CPU-backed Qwen run after receipt restoration and chain verification."
+    },
+    {
+      "path": "docs/github/screenshots/03_comparison.png",
+      "source": "evidence/plan-execution/browser-final/qa-compare-desktop.png",
+      "sha256": "82ee328ee6c4b23972c06587692e4a8c1908a3fcf086066c9f21ff9e744a2f9b",
+      "byte_preserved": true,
+      "description": "Actual scripted three-arm comparison, separate state, same authored trace."
+    },
+    {
+      "path": "docs/github/screenshots/04_restored_receipt.png",
+      "source": "evidence/plan-execution/browser-final/restored-receipt.png",
+      "sha256": "9d2c7d4f8c5bcfd7dda7f67a2fd204840365002fa85bf8ab019d80528075951b",
+      "byte_preserved": true,
+      "description": "Actual Archive receipt restored after refresh, with chain verification."
+    }
+  ],
+  "rights": "Project SVG/code MIT; Supercell imagery/fonts visible inside screenshots retain separate ownership and terms. See THIRD_PARTY_NOTICES.md."
+}

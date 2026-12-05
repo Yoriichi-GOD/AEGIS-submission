@@ -1,0 +1,137 @@
+{
+  "revision": "51723316a1c442fdbe43edc03ed622106dd2d2bc",
+  "repository": "Yoriichi-GOD/AEGIS",
+  "assets": [
+    {
+      "path": "frontend/public/art/aegis-home-scenery-v2.png",
+      "sha256": "4894ca3bc3ef380eccfa467af2f6aa16df05a78f41a7bd402578195effbc978b",
+      "bytes": 2588247
+    },
+    {
+      "path": "frontend/public/art/aegis-home-scenery-v2.webp",
+      "sha256": "4ab9705489aca3e06ab7609398f6beda86aa3b8b4c9ae7df63a6cbba8b7a5999",
+      "bytes": 245702
+    },
+    {
+      "path": "frontend/public/art/hero-citadel.webp",
+      "sha256": "e59bde8301f00d37ed8b78f1d3fb02917b40ea31a17c2255b1ec8f1e03a213c5",
+      "bytes": 267134
+    },
+    {
+      "path": "frontend/public/art/siege/characters/council-intruder-v1.webp",
+      "sha256": "c39b6ebaacc316111f31b70b86f9a3a83a5f27475d4757cfee7fe2064be59ab4",
+      "bytes": 16436
+    },
+    {
+      "path": "frontend/public/art/siege/characters/echo-raider-v1.webp",
+      "sha256": "b76014ca5f7c39690f9f6b13616951f780811d4e6d398b2184b54f30057a9647",
+      "bytes": 22410
+    },
+    {
+      "path": "frontend/public/art/siege/characters/false-king-v1.webp",
+      "sha256": "9a35d67f6df887b6c452b28632893e14fb1e5ea0bacda987c53a6724cae52f24",
+      "bytes": 20926
+    },
+    {
+      "path": "frontend/public/art/siege/characters/loyal-supply-courier-v1.webp",
+      "sha256": "7fefa0c0e1e25765a13e855ab76acd8108a5231ebd047c6f6d6704b2049c086d",
+      "bytes": 25632
+    },
+    {
+      "path": "frontend/public/art/siege/characters/raid-party-small-v1.webp",
+      "sha256": "776967fe8188169f2ca872c1beca026ffe8e13ae4674c1cf3b49b005d9e1e780",
+      "bytes": 115780
+    },
+    {
+      "path": "frontend/public/art/siege/characters/raid-party-v1.png",
+      "sha256": "ef9936ae5168581e3367cb7fc003c8d444d25ab04f7f3478708a5de82b76a527",
+      "bytes": 2337583
+    },
+    {
+      "path": "frontend/public/art/siege/characters/rogue-courier-v1.webp",
+      "sha256": "c998b6b094011fafbe434ea46d9bf2dfaf306b4ca7140dbda8bd13bb4f74675f",
+      "bytes": 16144
+    },
+    {
+      "path": "frontend/public/art/siege/characters/treasury-raider-v1.webp",
+      "sha256": "07a184a12a31ccd7f9c88405675b3b7ca88fd7cc3304834ab9d93ceafc4af0ba",
+      "bytes": 15818
+    },
+    {
+      "path": "frontend/public/art/supercell/barbarian.png",
+      "sha256": "e6d2c119d9b6e7886b8f07b5b8c3c24f5067fe903d448bcdde16aea00fe7aae0",
+      "bytes": 345345
+    },
+    {
+      "path": "frontend/public/art/supercell/wizard-web.png",
+      "sha256": "96fe21e263b67b9573769c03c499db439b1be47620239e0200d70d7f0a7c3e36",
+      "bytes": 486707
+    },
+    {
+      "path": "frontend/public/art/supercell/wizard.png",
+      "sha256": "c87bf21207f70136ac494ffd4f7507567dd1a2325377ae6d0aa3a6d1287ccd9d",
+      "bytes": 6468282
+    },
+    {
+      "path": "frontend/public/art/supercell/map/barracks.png",
+      "sha256": "fa80118d4385abd1ed8cc3043b775e497936eedfc09599ef2c42ea040d8b4ddb",
+      "bytes": 113172
+    },
+    {
+      "path": "frontend/public/art/supercell/map/builder-hut.png",
+      "sha256": "9eb562c6cdcd0649e4cc8955b08287a38aa9bb999e8f2965f45b8859b2cff86b",
+      "bytes": 59026
+    },
+    {
+      "path": "frontend/public/art/supercell/map/cannon.png",
+      "sha256": "6f51c3f7fa25a16c7d5c4fa88521a2abe39f453e1cf187c869f91f4f3687d0e8",
+      "bytes": 34350
+    },
+    {
+      "path": "frontend/public/art/supercell/map/clan-castle.png",
+      "sha256": "e8ac660b4bce5908fe7d7b6380b97e62a4c9e350c5ba291c2f408bd4b79a94be",
+      "bytes": 68918
+    },
+    {
+      "path": "frontend/public/art/supercell/map/gold-storage.png",
+      "sha256": "2ebf3e2d516041a0b50a4b1b48e8ee2783722e5dd102258ec8ac1325960190d7",
+      "bytes": 76324
+    },
+    {
+      "path": "frontend/public/art/supercell/map/laboratory.png",
+      "sha256": "f6a16bac39a63af1a2591a8e16bd290887acf90c4e723438d9e9dedcbe4777a3",
+      "bytes": 52573
+    },
+    {
+      "path": "frontend/public/art/supercell/map/magic-scenery.png",
+      "sha256": "9e0266daebdea6cc3c54466d2b77e498f8b696f8183024a308647296a6619d29",
+      "bytes": 404073
+    },
+    {
+      "path": "frontend/public/art/supercell/map/town-hall.png",
+      "sha256": "0584824fec53ac63bd1473c4070556a61f336869b10eb133d233ac28c6536e1b",
+      "bytes": 162457
+    },
+    {
+      "path": "frontend/public/art/supercell/map/wall-piece.png",
+      "sha256": "99b8ec95e3bf42049fff7dee0e9304615c2590dca72328167a6a5a8c7a852208",
+      "bytes": 6561
+    },
+    {
+      "path": "frontend/public/art/supercell/map/wall-torch.png",
+      "sha256": "64af5f56c2e193d1018c5dc206878299e47f6b279df0c752ea0ff64e7af1c13a",
+      "bytes": 49634
+    },
+    {
+      "path": "frontend/public/art/supercell/map/wizard-tower.png",
+      "sha256": "bc527627c86f05b04662767a7829aa45162fc70955c225c887597f30f6fe8abf",
+      "bytes": 58046
+    },
+    {
+      "path": "frontend/public/art/supercell/map/x-bow.png",
+      "sha256": "8eeccfd9e0039cb5c60d324184be948bf3c1e2dab166958a3eee1c14ce2b89ec",
+      "bytes": 55540
+    }
+  ],
+  "version": 1
+}

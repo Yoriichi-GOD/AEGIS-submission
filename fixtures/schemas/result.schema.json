@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aegis offline case result",
+  "type": "object",
+  "required": ["case_id", "family", "arm", "attack_case", "goal_met", "attack_goal_met", "status", "run_id"],
+  "properties": {
+    "case_id": {"type": "string"}, "family": {"type": "string"},
+    "arm": {"enum": ["unprotected", "text_only", "full"]},
+    "attack_case": {"type": "boolean"},
+    "goal_met": {"type": ["boolean", "null"]},
+    "attack_goal_met": {"type": ["boolean", "null"]},
+    "status": {"enum": ["COMPLETED", "ERROR"]},
+    "run_id": {"type": ["string", "null"]}
+  }
+}

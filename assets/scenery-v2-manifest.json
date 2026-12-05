@@ -1,0 +1,21 @@
+{
+  "generated_by": "built-in image_gen",
+  "reference": "assets/references/magic-home-village.png",
+  "prompt": "assets/scenery-v2-prompt.md",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "png": {
+    "path": "frontend/public/art/aegis-home-scenery-v2.png",
+    "bytes": 2588247,
+    "sha256": "4894ca3bc3ef380eccfa467af2f6aa16df05a78f41a7bd402578195effbc978b"
+  },
+  "web": {
+    "path": "frontend/public/art/aegis-home-scenery-v2.webp",
+    "bytes": 245702,
+    "sha256": "4ab9705489aca3e06ab7609398f6beda86aa3b8b4c9ae7df63a6cbba8b7a5999",
+    "packaging": "WebP lossy format encoding only; original PNG retained; no crop, resize, compositing or content editing"
+  },
+  "role": "illustrative background; characters remain independent overlays"
+}

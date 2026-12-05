@@ -1,0 +1,1016 @@
+[
+  {
+    "query": "Town Hall",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Town%20Hall",
+    "assets": [
+      {
+        "id": 102768,
+        "title": "Town Hall",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/Q9BoGQFuiR9uznNTwZox.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/Q9BoGQFuiR9uznNTwZox.png?width={width}",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": 102760,
+        "title": "Town Hall_02",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/EYji2iomySGJMaq63E2s.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/EYji2iomySGJMaq63E2s.png?width={width}",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "id": 66719,
+        "title": "Building_HV_Town_Hall_level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/3N2KrrM4VTTFxEKFsDxb.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/3N2KrrM4VTTFxEKFsDxb.png?width={width}",
+        "width": 801,
+        "height": 862
+      },
+      {
+        "id": 66723,
+        "title": "Building_HV_Town_Hall_level_10",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/33QB5s8vS4cJ9pMmJW6w.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/33QB5s8vS4cJ9pMmJW6w.png?width={width}",
+        "width": 952,
+        "height": 976
+      },
+      {
+        "id": 66718,
+        "title": "Building_HV_Town_Hall_level_5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/agx8WigPyxC3twEF1vSp.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/agx8WigPyxC3twEF1vSp.png?width={width}",
+        "width": 801,
+        "height": 851
+      },
+      {
+        "id": 66717,
+        "title": "Building_HV_Town_Hall_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/cnS9Vf1ie95AvehZCthr.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/cnS9Vf1ie95AvehZCthr.png?width={width}",
+        "width": 792,
+        "height": 851
+      },
+      {
+        "id": 66725,
+        "title": "Building_HV_Town_Hall_level_12_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/jDacTa8fr4ZXXKmaA85F.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/jDacTa8fr4ZXXKmaA85F.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 66736,
+        "title": "Building_HV_Town_Hall_level_15_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/KAF6pozYPmkpxMStmPg7.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/KAF6pozYPmkpxMStmPg7.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 66727,
+        "title": "Building_HV_Town_Hall_level_12_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RiPiWCAwjYGrYL3f2AhD.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RiPiWCAwjYGrYL3f2AhD.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 66721,
+        "title": "Building_HV_Town_Hall_level_8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/EkiXEgNaJBf65dtRjyxo.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/EkiXEgNaJBf65dtRjyxo.png?width={width}",
+        "width": 801,
+        "height": 923
+      },
+      {
+        "id": 66716,
+        "title": "Building_HV_Town_Hall_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/hafRdqGsDdTzmSwppBrs.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/hafRdqGsDdTzmSwppBrs.png?width={width}",
+        "width": 792,
+        "height": 784
+      },
+      {
+        "id": 66738,
+        "title": "Building_HV_Town_Hall_level_16_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/8g1jsLJBbjbDupP2Zoo3.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/8g1jsLJBbjbDupP2Zoo3.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      }
+    ]
+  },
+  {
+    "query": "Wizard Tower",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Wizard%20Tower",
+    "assets": [
+      {
+        "id": 65080,
+        "title": "Building_HV_Wizard_Tower_level_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/beRMS1JuG62H8MM1V1rU.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/beRMS1JuG62H8MM1V1rU.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65082,
+        "title": "Building_HV_Wizard_Tower_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RqxCgM5JYu7tV3tMAora.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RqxCgM5JYu7tV3tMAora.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65083,
+        "title": "Building_HV_Wizard_Tower_level_5_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/MomyyiZAECaErgFFdrf5.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/MomyyiZAECaErgFFdrf5.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65081,
+        "title": "Building_HV_Wizard_Tower_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/mbNg6RVjs7NrAc2WQ3CT.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/mbNg6RVjs7NrAc2WQ3CT.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65084,
+        "title": "Building_HV_Wizard_Tower_level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/8jdXkjXEMQitHZ2urugS.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/8jdXkjXEMQitHZ2urugS.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65091,
+        "title": "Building_HV_Wizard_Tower_level_13",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/AxPAcsHUCuwfr9zNYGcw.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/AxPAcsHUCuwfr9zNYGcw.png?width={width}",
+        "width": 100,
+        "height": 119
+      },
+      {
+        "id": 65092,
+        "title": "Building_HV_Wizard_Tower_level_14",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/hZhUyf9s4hm5vAKwgcgC.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/hZhUyf9s4hm5vAKwgcgC.png?width={width}",
+        "width": 100,
+        "height": 119
+      },
+      {
+        "id": 65085,
+        "title": "Building_HV_Wizard_Tower_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/ELYuKoDiMY1K5nZNorsX.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/ELYuKoDiMY1K5nZNorsX.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65090,
+        "title": "Building_HV_Wizard_Tower_level_12",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/DDUTMu9tnWRDfZiAfvdE.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/DDUTMu9tnWRDfZiAfvdE.png?width={width}",
+        "width": 100,
+        "height": 119
+      },
+      {
+        "id": 65086,
+        "title": "Building_HV_Wizard_Tower_level_8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/e91STXCY5MawEHpkAMJb.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/e91STXCY5MawEHpkAMJb.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65093,
+        "title": "Building_HV_Wizard_Tower_level_15",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/nceG5xt7amYnUxQRMMwp.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/nceG5xt7amYnUxQRMMwp.png?width={width}",
+        "width": 100,
+        "height": 119
+      }
+    ]
+  },
+  {
+    "query": "Clan Castle",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Clan%20Castle",
+    "assets": [
+      {
+        "id": 78989,
+        "title": "Clan castle cake",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/D91HKUAHvMca9jy1aRH6.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/D91HKUAHvMca9jy1aRH6.png?width={width}",
+        "width": 620,
+        "height": 647
+      },
+      {
+        "id": 65182,
+        "title": "Building_HV_Clan_Castle_level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/HAEeiG9wLs7WBGk3f9GD.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/HAEeiG9wLs7WBGk3f9GD.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65181,
+        "title": "Building_HV_Clan_Castle_level_5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/bHDM3hvseQCP5nMoLScw.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/bHDM3hvseQCP5nMoLScw.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65184,
+        "title": "Building_HV_Clan_Castle_level_8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/gW6ZwS1VT9gpcP7NRign.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/gW6ZwS1VT9gpcP7NRign.png?width={width}",
+        "width": 460,
+        "height": 520
+      },
+      {
+        "id": 65185,
+        "title": "Building_HV_Clan_Castle_level_9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/FZXugsyuFUXtLNttuyjE.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/FZXugsyuFUXtLNttuyjE.png?width={width}",
+        "width": 157,
+        "height": 168
+      },
+      {
+        "id": 65187,
+        "title": "Building_HV_Clan_Castle_level_11",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/Ud6U2EgMfgaE2XE8UcV1.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/Ud6U2EgMfgaE2XE8UcV1.png?width={width}",
+        "width": 451,
+        "height": 379
+      },
+      {
+        "id": 65186,
+        "title": "Building_HV_Clan_Castle_level_10",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/B9JBodCjQgfjcY9porDw.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/B9JBodCjQgfjcY9porDw.png?width={width}",
+        "width": 100,
+        "height": 116
+      },
+      {
+        "id": 65178,
+        "title": "Building_HV_Clan_Castle_level_2_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/mq6FdDSGTbaVa2gXmyxH.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/mq6FdDSGTbaVa2gXmyxH.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 65177,
+        "title": "Building_HV_Clan_Castle_level_2_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/WCwvi67ubgmU2d7ZNhLv.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/WCwvi67ubgmU2d7ZNhLv.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 65183,
+        "title": "Building_HV_Clan_Castle_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/s7oWDaaHFw8uRFpsadPv.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/s7oWDaaHFw8uRFpsadPv.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65180,
+        "title": "Building_HV_Clan_Castle_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/su4k2pSYEXZPYQUUsngz.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/su4k2pSYEXZPYQUUsngz.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65176,
+        "title": "Building_HV_Clan_Castle_level_2_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/dVbJLE2iFuJWX6Ept94C.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/dVbJLE2iFuJWX6Ept94C.png?width={width}",
+        "width": 290,
+        "height": 290
+      }
+    ]
+  },
+  {
+    "query": "Barracks",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Barracks",
+    "assets": [
+      {
+        "id": 150873,
+        "title": "Siege_Barracks_lvl6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/XeCm2BstSHxzWrbWG7Le.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/XeCm2BstSHxzWrbWG7Le.png?width={width}",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "id": 168090,
+        "title": "squad_barracks_lvl2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/NxvpLAmLpg8o13NLuEcA.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/NxvpLAmLpg8o13NLuEcA.png?width={width}",
+        "width": 252,
+        "height": 276
+      },
+      {
+        "id": 168095,
+        "title": "squad_barracks_lvl3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/g8NYdSTU17LPATTVSzrb.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/g8NYdSTU17LPATTVSzrb.png?width={width}",
+        "width": 252,
+        "height": 276
+      },
+      {
+        "id": 168102,
+        "title": "squad_barracks_lvl7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/TuTfDGDtkpLXJMb4kCNa.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/TuTfDGDtkpLXJMb4kCNa.png?width={width}",
+        "width": 275,
+        "height": 302
+      },
+      {
+        "id": 168101,
+        "title": "squad_barracks_lvl5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/2534bwiFWx5rFanvtzhe.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/2534bwiFWx5rFanvtzhe.png?width={width}",
+        "width": 252,
+        "height": 283
+      },
+      {
+        "id": 168097,
+        "title": "squad_barracks_lvl4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/S9HCVAF2bwEg2HhxTSRf.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/S9HCVAF2bwEg2HhxTSRf.png?width={width}",
+        "width": 252,
+        "height": 305
+      },
+      {
+        "id": 168103,
+        "title": "squad_barracks_lvl8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/bcAibUkdttnpUHJmrUZb.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/bcAibUkdttnpUHJmrUZb.png?width={width}",
+        "width": 275,
+        "height": 313
+      },
+      {
+        "id": 168104,
+        "title": "squad_barracks_lvl9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/jpYVBnqXtcA4arsxnF7h.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/jpYVBnqXtcA4arsxnF7h.png?width={width}",
+        "width": 275,
+        "height": 313
+      },
+      {
+        "id": 168093,
+        "title": "squad_barracks_lvl1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/fz9HrjfVmoWp9rUJWdyf.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/fz9HrjfVmoWp9rUJWdyf.png?width={width}",
+        "width": 252,
+        "height": 276
+      },
+      {
+        "id": 168110,
+        "title": "squad_barracks_lvl12",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RGVRsfcvkEspL9DQw66K.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RGVRsfcvkEspL9DQw66K.png?width={width}",
+        "width": 314,
+        "height": 304
+      },
+      {
+        "id": 168106,
+        "title": "squad_barracks_lvl10",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/gmd4JKa9ZECicdKkUEzV.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/gmd4JKa9ZECicdKkUEzV.png?width={width}",
+        "width": 310,
+        "height": 285
+      },
+      {
+        "id": 168094,
+        "title": "squad_barracks_lvl3_empty",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/qGtofRoaF2oqPbZ39nZz.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/qGtofRoaF2oqPbZ39nZz.png?width={width}",
+        "width": 252,
+        "height": 276
+      }
+    ]
+  },
+  {
+    "query": "Gold Storage",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Gold%20Storage",
+    "assets": [
+      {
+        "id": 98346,
+        "title": "darkdays_storage_gold",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RBuCyMWXadXB88NLrpRo.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RBuCyMWXadXB88NLrpRo.png?width={width}",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "id": 65307,
+        "title": "Building_HV_Gold_Storage_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RrzngkSWBASp1TGbf6Uz.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RrzngkSWBASp1TGbf6Uz.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65313,
+        "title": "Building_HV_Gold_Storage_level_8_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/DtVFXaEj8ay1quFy1KWp.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/DtVFXaEj8ay1quFy1KWp.png?width={width}",
+        "width": 3000,
+        "height": 1073
+      },
+      {
+        "id": 52213,
+        "title": "Building_HV_Gold_Storage_level_8_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/euDsLJDADS6ZJ63cEWzy.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/euDsLJDADS6ZJ63cEWzy.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 65308,
+        "title": "Building_HV_Gold_Storage_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/qtMkaGqpxAhH8KAc2tk9.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/qtMkaGqpxAhH8KAc2tk9.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65317,
+        "title": "Building_HV_Gold_Storage_level_12",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/2SbWoGKNGYpgRWzD7iJM.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/2SbWoGKNGYpgRWzD7iJM.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65319,
+        "title": "Building_HV_Gold_Storage_level_14",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/QZiFbNYa2u1pAmn7qmoH.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/QZiFbNYa2u1pAmn7qmoH.png?width={width}",
+        "width": 105,
+        "height": 120
+      },
+      {
+        "id": 65320,
+        "title": "Building_HV_Gold_Storage_level_15",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/op3UCRDsnQf4tmNDKpDE.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/op3UCRDsnQf4tmNDKpDE.png?width={width}",
+        "width": 225,
+        "height": 235
+      },
+      {
+        "id": 65311,
+        "title": "Building_HV_Gold_Storage_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/nyGvFAV5uP3rnUwD86Jh.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/nyGvFAV5uP3rnUwD86Jh.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65321,
+        "title": "Building_HV_Gold_Storage_level_16",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/immK3pf68enKChQvRHCN.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/immK3pf68enKChQvRHCN.png?width={width}",
+        "width": 253,
+        "height": 264
+      },
+      {
+        "id": 65314,
+        "title": "Building_HV_Gold_Storage_level_9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/k8aY7oeqRktjDrFNbVJ5.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/k8aY7oeqRktjDrFNbVJ5.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65318,
+        "title": "Building_HV_Gold_Storage_level_13",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/MDA45HVu548ttCzDMFeD.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/MDA45HVu548ttCzDMFeD.png?width={width}",
+        "width": 225,
+        "height": 235
+      }
+    ]
+  },
+  {
+    "query": "Laboratory",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Laboratory",
+    "assets": [
+      {
+        "id": 64370,
+        "title": "Building_HV_Laboratory_level_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/jdWRkkBZu95t4S5U69dh.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/jdWRkkBZu95t4S5U69dh.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64369,
+        "title": "Building_HV_Laboratory_level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/NU4QCrKcMrEkjUT69DQQ.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/NU4QCrKcMrEkjUT69DQQ.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64374,
+        "title": "Building_HV_Laboratory_level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/7w5BmTCgQVjgt7x7Kfvn.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/7w5BmTCgQVjgt7x7Kfvn.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64375,
+        "title": "Building_HV_Laboratory_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/GZDH6bQXWoHmyqQUKQeD.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/GZDH6bQXWoHmyqQUKQeD.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64178,
+        "title": "Building_HV_Laboratory_level_14",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/GMBRMRAzx58A2uCizUAE.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/GMBRMRAzx58A2uCizUAE.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 64379,
+        "title": "Building_HV_Laboratory_level_11",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RyobFkPaNjzbQKTr7jmt.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RyobFkPaNjzbQKTr7jmt.png?width={width}",
+        "width": 100,
+        "height": 100
+      },
+      {
+        "id": 64380,
+        "title": "Building_HV_Laboratory_level_12",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/zt17eNd8gJjCDDDGy6oq.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/zt17eNd8gJjCDDDGy6oq.png?width={width}",
+        "width": 100,
+        "height": 100
+      },
+      {
+        "id": 64372,
+        "title": "Building_HV_Laboratory_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/eQRpqDMbXZUNVMK8y5w7.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/eQRpqDMbXZUNVMK8y5w7.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64377,
+        "title": "Building_HV_Laboratory_level_9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/hg8fUAbfoMHpVJEQSFx5.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/hg8fUAbfoMHpVJEQSFx5.png?width={width}",
+        "width": 245,
+        "height": 290
+      },
+      {
+        "id": 64373,
+        "title": "Building_HV_Laboratory_level_5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/Hc2VepbAQpoed6N4SUPs.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/Hc2VepbAQpoed6N4SUPs.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64376,
+        "title": "Building_HV_Laboratory_level_8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/5MtPxDaRxmREhFRrxGyk.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/5MtPxDaRxmREhFRrxGyk.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 64371,
+        "title": "Building_HV_Laboratory_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/4WxVkcmQ7n5WCoTta3of.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/4WxVkcmQ7n5WCoTta3of.png?width={width}",
+        "width": 290,
+        "height": 290
+      }
+    ]
+  },
+  {
+    "query": "X-Bow",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=X-Bow",
+    "assets": [
+      {
+        "id": 88433,
+        "title": "X-Bow_lvl12_2k",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/3LxuD5yozF3avR89FF5A.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/3LxuD5yozF3avR89FF5A.png?width={width}",
+        "width": 2048,
+        "height": 2048
+      },
+      {
+        "id": 168208,
+        "title": "X-Bow_lvl14",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/mttRFTjaee17rq7KqFUq.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/mttRFTjaee17rq7KqFUq.png?width={width}",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "id": 150904,
+        "title": "X-Bow_lvl13",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/KZsGuDmZNFXNJ3PdQ5J3.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/KZsGuDmZNFXNJ3PdQ5J3.png?width={width}",
+        "width": 2569,
+        "height": 2225
+      },
+      {
+        "id": 65136,
+        "title": "Building_HV_X-Bow_level_10",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/8kyHfz3o9H1x5Pjj9CTd.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/8kyHfz3o9H1x5Pjj9CTd.png?width={width}",
+        "width": 100,
+        "height": 98
+      },
+      {
+        "id": 65469,
+        "title": "Building_BB_X-Bow_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/gaUJ6AbEEu5NEwKU6r1Y.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/gaUJ6AbEEu5NEwKU6r1Y.png?width={width}",
+        "width": 100,
+        "height": 113
+      },
+      {
+        "id": 65127,
+        "title": "Building_HV_X-Bow_level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/8aGC9YbRvKrafzbrNQzB.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/8aGC9YbRvKrafzbrNQzB.png?width={width}",
+        "width": 500,
+        "height": 500
+      },
+      {
+        "id": 65133,
+        "title": "Building_HV_X-Bow_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/vAFTxpwYoG7mPGRBFZpX.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/vAFTxpwYoG7mPGRBFZpX.png?width={width}",
+        "width": 100,
+        "height": 98
+      },
+      {
+        "id": 65466,
+        "title": "Building_BB_X-Bow_level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/jU8AydiXpHgWiJExHrPL.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/jU8AydiXpHgWiJExHrPL.png?width={width}",
+        "width": 100,
+        "height": 113
+      },
+      {
+        "id": 65134,
+        "title": "Building_HV_X-Bow_level_8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/DSN6ziZo6jmYm7seV4gB.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/DSN6ziZo6jmYm7seV4gB.png?width={width}",
+        "width": 100,
+        "height": 98
+      },
+      {
+        "id": 65468,
+        "title": "Building_BB_X-Bow_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/crQ2QqWkXBW1mQWoXfpD.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/crQ2QqWkXBW1mQWoXfpD.png?width={width}",
+        "width": 100,
+        "height": 113
+      },
+      {
+        "id": 65131,
+        "title": "Building_HV_X-Bow_level_5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/ARVAUgU4CgXoRXCqhKuj.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/ARVAUgU4CgXoRXCqhKuj.png?width={width}",
+        "width": 100,
+        "height": 98
+      },
+      {
+        "id": 65135,
+        "title": "Building_HV_X-Bow_level_9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/ETj65H2bv1DxFYnh8QZn.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/ETj65H2bv1DxFYnh8QZn.png?width={width}",
+        "width": 100,
+        "height": 98
+      }
+    ]
+  },
+  {
+    "query": "Builder Hut",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=12&page=1&order=RELEVANCE&q=Builder%20Hut",
+    "assets": [
+      {
+        "id": 93873,
+        "title": "Building_HV_Builder_Hut_Level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/Qwkd4YxDaPQKYmyGWBMs.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/Qwkd4YxDaPQKYmyGWBMs.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 93872,
+        "title": "Building_HV_Builder_Hut_Level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/BGSyzb8JSAWo6JRPUGK8.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/BGSyzb8JSAWo6JRPUGK8.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 64205,
+        "title": "Building_HV_Builder_Hut_Level_5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/yVHiwmwNfZQFfVyRgvQF.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/yVHiwmwNfZQFfVyRgvQF.png?width={width}",
+        "width": 182,
+        "height": 223
+      },
+      {
+        "id": 64204,
+        "title": "Building_HV_Builder_Hut_Level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/5fXFSZE7qkftHYWdWrEQ.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/5fXFSZE7qkftHYWdWrEQ.png?width={width}",
+        "width": 3000,
+        "height": 1073
+      },
+      {
+        "id": 51800,
+        "title": "Building_HV_Builder_Hut_Level_2_3_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/4poNNRuU7mYMz8ej95sC.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/4poNNRuU7mYMz8ej95sC.png?width={width}",
+        "width": 658,
+        "height": 345
+      },
+      {
+        "id": 168207,
+        "title": "BuilderHut_lvl9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/7isdxaTEw9vLtpDc7WHa.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/7isdxaTEw9vLtpDc7WHa.png?width={width}",
+        "width": 1500,
+        "height": 1500
+      },
+      {
+        "id": 157020,
+        "title": "BuilderHut_lvl8 ",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/pa6nt52EDRz7u4Cw2WSk.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/pa6nt52EDRz7u4Cw2WSk.png?width={width}",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "id": 65346,
+        "title": "Building_BB_Healing_Hut_level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/pYiC21Dxj9uzkpYnF5b3.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/pYiC21Dxj9uzkpYnF5b3.png?width={width}",
+        "width": 250,
+        "height": 225
+      },
+      {
+        "id": 65341,
+        "title": "Building_BB_Healing_Hut_level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/jo5HenJer5LJXrBTfWX1.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/jo5HenJer5LJXrBTfWX1.png?width={width}",
+        "width": 100,
+        "height": 90
+      },
+      {
+        "id": 65344,
+        "title": "Building_BB_Healing_Hut_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/9ow83TLTC5DQ4SmHtrpV.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/9ow83TLTC5DQ4SmHtrpV.png?width={width}",
+        "width": 100,
+        "height": 90
+      },
+      {
+        "id": 65342,
+        "title": "Building_BB_Healing_Hut_level_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/6fsS78116FECRPWezfsE.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/6fsS78116FECRPWezfsE.png?width={width}",
+        "width": 100,
+        "height": 90
+      },
+      {
+        "id": 65343,
+        "title": "Building_BB_Healing_Hut_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/SqH6U6qLjUL68Q8vBafv.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/SqH6U6qLjUL68Q8vBafv.png?width={width}",
+        "width": 100,
+        "height": 90
+      }
+    ]
+  },
+  {
+    "query": "Building_HV_Barracks",
+    "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=Building_HV_Barracks",
+    "assets": [
+      {
+        "id": 64317,
+        "title": "Building_HV_Barracks_level_10",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/2WicnhZXRAHR5kfZfUWg.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/2WicnhZXRAHR5kfZfUWg.png?width={width}",
+        "width": 225,
+        "height": 248
+      },
+      {
+        "id": 64316,
+        "title": "Building_HV_Barracks_level_9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/cRkWM3iR6dyysuB71tWF.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/cRkWM3iR6dyysuB71tWF.png?width={width}",
+        "width": 217,
+        "height": 220
+      },
+      {
+        "id": 64318,
+        "title": "Building_HV_Barracks_level_11",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/pzNp4NhjWxr2QC9zBCqk.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/pzNp4NhjWxr2QC9zBCqk.png?width={width}",
+        "width": 238,
+        "height": 233
+      },
+      {
+        "id": 64341,
+        "title": "Building_HV_Barracks_level_14",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/tVQ1tPEwJWGURL6aaeEM.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/tVQ1tPEwJWGURL6aaeEM.png?width={width}",
+        "width": 110,
+        "height": 131
+      },
+      {
+        "id": 64309,
+        "title": "Building_HV_Barracks_level_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/ojkd8KpPQPbNYtkE7YUN.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/ojkd8KpPQPbNYtkE7YUN.png?width={width}",
+        "width": 232,
+        "height": 216
+      },
+      {
+        "id": 64311,
+        "title": "Building_HV_Barracks_level_4",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/RYThuwBU6ZJgC8tWRaBy.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/RYThuwBU6ZJgC8tWRaBy.png?width={width}",
+        "width": 232,
+        "height": 211
+      },
+      {
+        "id": 64314,
+        "title": "Building_HV_Barracks_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/hvvhbRW3CnDu7xkweU48.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/hvvhbRW3CnDu7xkweU48.png?width={width}",
+        "width": 232,
+        "height": 233
+      },
+      {
+        "id": 64312,
+        "title": "Building_HV_Barracks_level_5",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/UaJXGVUT1hZBp4WsbJ9z.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/UaJXGVUT1hZBp4WsbJ9z.png?width={width}",
+        "width": 231,
+        "height": 235
+      },
+      {
+        "id": 64313,
+        "title": "Building_HV_Barracks_level_6",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/GQY84qcZpZK1bmeQrvHP.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/GQY84qcZpZK1bmeQrvHP.png?width={width}",
+        "width": 245,
+        "height": 233
+      },
+      {
+        "id": 64342,
+        "title": "Building_HV_Barracks_level_15",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/MCwJEStge92xjf3BvT4J.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/MCwJEStge92xjf3BvT4J.png?width={width}",
+        "width": 215,
+        "height": 256
+      },
+      {
+        "id": 64320,
+        "title": "Building_HV_Barracks_level_13",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/4SgScHEe11b4w7m1PG9x.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/4SgScHEe11b4w7m1PG9x.png?width={width}",
+        "width": 437,
+        "height": 437
+      },
+      {
+        "id": 64343,
+        "title": "Building_HV_Barracks_level_16",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/rs7Y2rCfFL2eazFHdFUE.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/rs7Y2rCfFL2eazFHdFUE.png?width={width}",
+        "width": 215,
+        "height": 256
+      },
+      {
+        "id": 64308,
+        "title": "Building_HV_Barracks_level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/nZTVY845xPCF6QCD9egd.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/nZTVY845xPCF6QCD9egd.png?width={width}",
+        "width": 186,
+        "height": 208
+      },
+      {
+        "id": 64174,
+        "title": "Building_HV_Barracks_level_17",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/xaujnS2wcpcdWqSpWdKN.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/xaujnS2wcpcdWqSpWdKN.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 123271,
+        "title": "Building_HV_Barracks_level_19",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/UiBqBciH5SHWm2EcGHwP.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/UiBqBciH5SHWm2EcGHwP.png?width={width}",
+        "width": 4096,
+        "height": 4096
+      },
+      {
+        "id": 64319,
+        "title": "Building_HV_Barracks_level_12",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/QKn2UoTAgz9d91B948UN.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/QKn2UoTAgz9d91B948UN.png?width={width}",
+        "width": 263,
+        "height": 233
+      },
+      {
+        "id": 85844,
+        "title": "Building_HV_Barracks_level_18",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/nJrQA9MXFCWa4SM44wSB.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/nJrQA9MXFCWa4SM44wSB.png?width={width}",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "id": 64315,
+        "title": "Building_HV_Barracks_level_8",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/BCnEFRwjh4NBpHFk239G.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/BCnEFRwjh4NBpHFk239G.png?width={width}",
+        "width": 217,
+        "height": 228
+      },
+      {
+        "id": 64310,
+        "title": "Building_HV_Barracks_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/JWJEU8eZ8LPMcXMb8oWH.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/JWJEU8eZ8LPMcXMb8oWH.png?width={width}",
+        "width": 220,
+        "height": 201
+      },
+      {
+        "id": 51779,
+        "title": "Building_HV_Barracks_broken",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/7qwJFT9132bzbJ1VdEo1.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/7qwJFT9132bzbJ1VdEo1.png?width={width}",
+        "width": 122,
+        "height": 120
+      },
+      {
+        "id": 65335,
+        "title": "Building_BB_Builder_Barracks_level_7",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/DocNPVkwvsAVRY5NZmXt.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/DocNPVkwvsAVRY5NZmXt.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65329,
+        "title": "Building_BB_Builder_Barracks_level_1",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/2Vof9GDDB6q9xtwhED4J.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/2Vof9GDDB6q9xtwhED4J.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65337,
+        "title": "Building_BB_Builder_Barracks_level_9",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/Wr1y8MbKJTUZzkw3WD5H.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/Wr1y8MbKJTUZzkw3WD5H.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65331,
+        "title": "Building_BB_Builder_Barracks_level_3",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/13GD4rugBBUFNdSS3WTJ.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/13GD4rugBBUFNdSS3WTJ.png?width={width}",
+        "width": 290,
+        "height": 290
+      },
+      {
+        "id": 65330,
+        "title": "Building_BB_Builder_Barracks_level_2",
+        "preview_url": "https://media.ffycdn.net/eu/supercell/mCKr1HLPqREtVH63JGJi.png?width=800",
+        "generic_url": "https://media.ffycdn.net/eu/supercell/mCKr1HLPqREtVH63JGJi.png?width={width}",
+        "width": 290,
+        "height": 290
+      }
+    ]
+  }
+]

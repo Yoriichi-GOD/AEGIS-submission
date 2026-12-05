@@ -1,0 +1,17 @@
+.session-reset{padding:7px 10px;min-height:40px;gap:5px;font-size:11px;background:transparent;border-color:#504b40;color:#c8c2b5}
+.session-reset svg{flex:none}
+.semantic-inspection{margin-top:24px;padding-top:24px;border-top:1px solid #484236}
+.semantic-inspection>p{max-width:75ch;margin:10px 0 14px;font-size:13px;color:#c8c2b5;line-height:1.7}
+.semantic-inspection .semantic-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}
+.semantic-status{font-size:12px;color:#c8c2b5}
+.semantic-result{padding:18px;border:1px solid #61553d;background:#23211b;border-radius:8px;margin-top:14px}
+.semantic-result h4{font-size:14px;margin-bottom:10px}
+.semantic-result p{font-size:13px;line-height:1.7;margin:8px 0}
+.semantic-result .semantic-numbers{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;margin:12px 0;color:#ddd7c9}
+.semantic-result code{overflow-wrap:anywhere}
+.semantic-evidence{margin-top:14px;font-size:12px;line-height:1.7}
+.semantic-evaluation{margin-top:22px;padding-top:18px;border-top:1px solid #4c4436}
+.semantic-evaluation>p{font-size:12px;line-height:1.7;color:#c8c2b5;margin:10px 0}
+.semantic-evaluation th,.semantic-evaluation td{font-size:12px;padding:12px 10px}
+.semantic-evaluation .semantic-gate{padding:12px 14px;background:#2b261d;border:1px solid #5e5037;border-radius:6px;color:#eed5a6}
+@media(max-width:540px){.session-reset{min-width:40px;padding:7px}.session-reset span{display:none}.session-control select{width:clamp(110px,32vw,146px);max-width:calc(100vw - 205px)}.semantic-result{padding:14px}.semantic-result .semantic-numbers{gap:9px 14px}}

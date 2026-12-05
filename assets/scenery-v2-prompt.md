@@ -1,0 +1,13 @@
+# Home-village scenery generation
+
+Built-in image generation, 28 November 2026. Input reference: official Supercell fan-kit `Scenery_Ingame_Magic`, asset66085, downloaded as `assets/references/magic-home-village.png`. Its source, dimensions and hash are in `assets/references/selected-scenery.json`. The reference remains a reference image; the new background is a generated scene. Existing official wizard/barbarian remain separate CSS overlays. No characters were baked into the generated background.
+
+## Final prompt
+
+Use case: stylized-concept. Asset type: new wide landscape PNG background for the AEGIS landing page. Image1 is a reference only: the official Clash of Clans Magic Home Village scenery. Create a new coherent home-village scenery inspired by its isometric camera, wide open buildable clearing, evergreen forest, rocky perimeter and jewel details. Do not copy the screenshot or include UI. The user wants a strategy-game home village, rather than the front-on palace in our older hero.
+
+Composition: panoramic16:9 landscape. High isometric three-quarter overview. An open grassy stone-and-earth courtyard occupies the middle; a compact original silver-grey gatehouse and a small fortified citadel sit on the right half, ringed by forest and pale weathered rock terraces. A winding path connects the village buildings. The left half has quiet dark woodland and shadowed clearing with low visual noise so the existing silver HTML heading stays readable. The lower right has a clear grounded ledge where two small character overlays will later stand. Keep foreground edge visible; avoid an enormous featureless center and avoid filling scene with dozens of buildings.
+
+Style: polished, tactile, playful3D game scenery with chunky beveled stone, rounded trees, rich material detail, painterly ambient occlusion and crisp readable silhouettes, reminiscent of home village scenery in Clash of Clans. Dusk lighting, neutral charcoal shadows, silver stone and emerald/olive greenery, warm amber windows and restrained violet crystals. No blue/navy cast. Atmospheric but readable; warm light guides attention toward the right-side gate. No text, logos, interface, labels, wizard, barbarian, people or troops. Characters will be separate existing image overlays. Produce a finished usable background PNG, not a mock website.
+
+Saved project output: `frontend/public/art/aegis-home-scenery-v2.png`. Previous hero remains preserved. This generated scenery is illustrative, never software execution evidence. The official source-reference copyright remains Supercell's; no endorsement is implied. Applicable generated-output terms do not relicense the source reference or official character assets.

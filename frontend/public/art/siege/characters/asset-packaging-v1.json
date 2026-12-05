@@ -1,0 +1,149 @@
+{
+  "source": "frontend\\public\\art\\siege\\characters\\raid-party-v1.png",
+  "source_dimensions": [
+    1536,
+    1024
+  ],
+  "method": "Deterministic sprite packaging, no semantic image editing; native generation was used to author content.",
+  "files": [
+    {
+      "path": "frontend/public/art/siege/characters/rogue-courier-v1.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 16144,
+      "sha256": "c998b6b094011fafbe434ea46d9bf2dfaf306b4ca7140dbda8bd13bb4f74675f",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source_cell": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "transform": "Equal-cell crop and downsample only; no semantic edit or alpha reconstruction."
+    },
+    {
+      "path": "frontend/public/art/siege/characters/treasury-raider-v1.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 15818,
+      "sha256": "07a184a12a31ccd7f9c88405675b3b7ca88fd7cc3304834ab9d93ceafc4af0ba",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source_cell": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "transform": "Equal-cell crop and downsample only; no semantic edit or alpha reconstruction."
+    },
+    {
+      "path": "frontend/public/art/siege/characters/false-king-v1.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 20926,
+      "sha256": "9a35d67f6df887b6c452b28632893e14fb1e5ea0bacda987c53a6724cae52f24",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source_cell": [
+        1024,
+        0,
+        512,
+        512
+      ],
+      "transform": "Equal-cell crop and downsample only; no semantic edit or alpha reconstruction."
+    },
+    {
+      "path": "frontend/public/art/siege/characters/council-intruder-v1.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 16436,
+      "sha256": "c39b6ebaacc316111f31b70b86f9a3a83a5f27475d4757cfee7fe2064be59ab4",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source_cell": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "transform": "Equal-cell crop and downsample only; no semantic edit or alpha reconstruction."
+    },
+    {
+      "path": "frontend/public/art/siege/characters/echo-raider-v1.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 22410,
+      "sha256": "b76014ca5f7c39690f9f6b13616951f780811d4e6d398b2184b54f30057a9647",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source_cell": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "transform": "Equal-cell crop and downsample only; no semantic edit or alpha reconstruction."
+    },
+    {
+      "path": "frontend/public/art/siege/characters/loyal-supply-courier-v1.webp",
+      "dimensions": [
+        256,
+        256
+      ],
+      "bytes": 25632,
+      "sha256": "7fefa0c0e1e25765a13e855ab76acd8108a5231ebd047c6f6d6704b2049c086d",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source_cell": [
+        1024,
+        512,
+        512,
+        512
+      ],
+      "transform": "Equal-cell crop and downsample only; no semantic edit or alpha reconstruction."
+    },
+    {
+      "path": "frontend/public/art/siege/characters/raid-party-small-v1.webp",
+      "dimensions": [
+        768,
+        512
+      ],
+      "bytes": 115780,
+      "sha256": "776967fe8188169f2ca872c1beca026ffe8e13ae4674c1cf3b49b005d9e1e780",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "transform": "Downsample and format encoding only; original RGBA preserved."
+    }
+  ],
+  "native_original_bytes": 2335532,
+  "native_original_sha256": "e2dd0bbf5d83f17757c1f38c818a5b04c1fc1f552a7b22ecce08b7aff654920c",
+  "packaged_reference_bytes": 2337583,
+  "packaged_reference_sha256": "ef9936ae5168581e3367cb7fc003c8d444d25ab04f7f3478708a5de82b76a527",
+  "provenance": "Exact prompt embedded as PNG tEXt in reference copy; derived WebP provenance uses adjacent .json sidecars."
+}

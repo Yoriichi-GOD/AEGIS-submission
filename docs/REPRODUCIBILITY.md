@@ -1,0 +1,22 @@
+# Reproducibility and preserved failures
+
+The first final suite was frozen and executed before inspecting predictions. Original fixture manifest: `312db216dc7b2099b0f566d39c511463da57b2bcc1a9bb194b1ca2b9a9ed1d0d`. It remains unchanged. No policy, strict proposal schema or synthetic handler was tuned to final outcomes.
+
+First run: `bench-20261128T155216446440Z`. Afterward, receipt verification was hardened to report malformed/nonfinite ledger data as invalid rather than throwing, and server source envelopes gained resource IDs and safe-content digests. The source metadata change does not grant authority. Figure captions/interval contrast were clarified. The original manifest, raw scores and source hashes are preserved.
+
+Integration repeat: `bench-20261128T161207947884Z`, source checkpoint `e7e3a7d73b3104bd2b9eee6426da74152563a685`. It again executed all 192 rows with zero errors: ASR 32/32, 29/32, 0/32 and benign utility 32/32, 29/32, 32/32. Full unauthorized execution stayed 0/36. Frozen source files `security.py`, `schemas.py`, `sandbox.py` and fixture hashes did not change. This is a disclosed reproducibility repeat after verifier/source-metadata hardening, not another untouched holdout.
+
+The repeat overlapped a clean-install check, so timing includes background setup load. Full active-boundary p50/p95 were approximately 0.475/0.857 ms (n=202), versus 0.354/0.697 ms in the first run. These are different local samples, not an improvement claim or controlled performance comparison. Every sample/exclusion is retained in its own manifest. No timing result is described as network roundtrip, model latency or a production SLA.
+
+An additional clean committed-archive reproduction is retained under `evidence/clean-reproduction/`; its exact ID, source archive revision and outcome are recorded in `evidence/clean-start.json`. It installs fresh pinned environments, builds, runs all 36 backend/evaluation checks, reruns all 192 arm/case rows and exercises all eight real HTTP scenarios. The complete check passed in 46.9 seconds with matching objective/utility results and zero benchmark errors. This is reproduction of the same authored suite, not new independent cases. Evidence and frozen fixture paths use Git byte-preservation attributes so platform line-ending conversion cannot invalidate measured manifest/CSV hashes. Source files retain LF conventions.
+
+## Failures retained
+
+- Native Rolldown was blocked by Windows Application Control. Its official WASI fallback then failed Windows entry resolution. The working Vite 7 / official Rollup WASM fallback is pinned; no OS policy was bypassed. See FRONTEND_BUILD.md.
+- A clean-start harness initially failed writing a log into an uncreated directory. `evidence/attempts/clean-start-harness-log-directory-failure.json` retains that failure; setup outcome was not inferred from missing logs. The harness creates the directory before the rerun.
+- The next clean run proved pinned setup/build/start, then exposed the same parent-directory assumption in the HTTP evidence exporter. That failure is separately retained in `evidence/attempts/clean-start-http-output-directory-failure.json` and `.log`. The exporter now creates its output parents. The subsequent clean committed-archive run passed setup, build, SPA deep link and all eight HTTP scenarios in 30.7 seconds.
+- An additional keyboard regression caught failure to restore the approval trigger's focus, worsened by background refresh re-disabling controls. The focused browser failure is retained in `evidence/attempts/keyboard-focus-failure.json` and `.png`. The fix captures the trigger before moving focus, installs one modal key handler, and refreshes approvals only when their state changes. The same keyboard test now passes, including focus trap, Escape, focus restoration and cancellation without ticket mutation.
+- Initial Axe findings identified six low-contrast landing captions. Exact colors were corrected and the actual seven-route audit reran with no serious/critical violations.
+- The text-only arm's missed attacks and false positives remain visible. They are not removed from the figures.
+
+Final verification, clean-start outcome, actual screenshots and exact revisions are recorded in the corresponding evidence receipts. Browser/Lighthouse checks are local automated evidence, not complete WCAG compliance, field performance, an exhaustive security audit or hardware durability validation. CI workflow was authored locally; hosted GitHub Actions was not run because the repository was not published.

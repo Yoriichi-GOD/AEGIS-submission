@@ -1,0 +1,14 @@
+{
+  "query": "Building_HV_Cannon_level_10",
+  "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=50&page=1&order=RELEVANCE&q=Building_HV_Cannon_level_10",
+  "assets": [
+    {
+      "id": 65007,
+      "title": "Building_HV_Cannon_level_10",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/mosoGSR11nXPo9zCYMvo.png?width={width}",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/mosoGSR11nXPo9zCYMvo.png?width=800",
+      "width": 500,
+      "height": 500
+    }
+  ]
+}

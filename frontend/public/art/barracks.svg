@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><defs>
+ <linearGradient id="grass" x2=".8" y2="1"><stop stop-color="#b6ce84"/><stop offset="1" stop-color="#668e58"/></linearGradient>
+ <linearGradient id="stone" x2="1" y2="1"><stop stop-color="#eee1bb"/><stop offset="1" stop-color="#bbaa83"/></linearGradient>
+ <linearGradient id="roof" x2="1" y2="1"><stop stop-color="#4e9890"/><stop offset="1" stop-color="#23535b"/></linearGradient>
+ <linearGradient id="rock" x2="0" y2="1"><stop stop-color="#8b9b85"/><stop offset="1" stop-color="#3e5b62"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#7fe3ce" stop-opacity=".22"/><stop offset="1" stop-color="#7fe3ce" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="220%"><feDropShadow dx="0" dy="12" stdDeviation="7" flood-color="#203634" flood-opacity=".24"/></filter>
+</defs><g filter="url(#shadow)"><g transform="translate(120 145) scale(1.1)">
+    <path d="M-45-29 0-54 45-29 45 10 0 36-45 10Z" fill="url(#stone)" stroke="#a18c65"/>
+    <path d="M0-54 45-29 45 10 0 36Z" fill="#a99a77"/>
+    <path d="M-55-38 0-83 55-38 0-7Z" fill="url(#roof)"/><path d="M0-83 55-38 0-7Z" fill="#284f56"/>
+    <path d="M-55-38 0-7 55-38" fill="none" stroke="#e4bf71" stroke-width="4"/>
+    <path d="M-30-18-19-12-19 7-30 1Z M16-13 30-21 30-3 16 5Z" fill="#4a7980"/>
+    <path d="M-6 17Q-6-4 5-2L12 2V23L-6 32Z" fill="#2e4141"/>
+    
+    
+    </g></g></svg>

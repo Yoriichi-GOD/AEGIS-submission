@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-11-29T08:28:47.100615+00:00",
+  "status": "PASSED",
+  "readme_lines": 171,
+  "local_file_references": 81,
+  "missing_references": [],
+  "capture_hash_checks": [
+    {
+      "path": "docs/github/screenshots/01_landing.png",
+      "source": "evidence/functionality/browser-final/landing-desktop.png",
+      "sha256": "e7c1b2ea9dcfa4645be11eb9cf36ee854464129130eba1a004027ad46bdbdcb9",
+      "copy_matches_source": true
+    },
+    {
+      "path": "docs/github/screenshots/02_local_operator.png",
+      "source": "evidence/plan-execution/cpu-browser-final/local-model-desktop.png",
+      "sha256": "73dfedd6cad9ab93cc06265c39bbfd09fa279673e4c2fd506fc422ca0617e70b",
+      "copy_matches_source": true
+    },
+    {
+      "path": "docs/github/screenshots/03_comparison.png",
+      "source": "evidence/plan-execution/browser-final/qa-compare-desktop.png",
+      "sha256": "82ee328ee6c4b23972c06587692e4a8c1908a3fcf086066c9f21ff9e744a2f9b",
+      "copy_matches_source": true
+    },
+    {
+      "path": "docs/github/screenshots/04_restored_receipt.png",
+      "source": "evidence/plan-execution/browser-final/restored-receipt.png",
+      "sha256": "9d2c7d4f8c5bcfd7dda7f67a2fd204840365002fa85bf8ab019d80528075951b",
+      "copy_matches_source": true
+    }
+  ],
+  "banner_xml": "VALID",
+  "banner_render": "Rendered with Playwright/installed Microsoft Edge and visually inspected",
+  "banner_preview": "docs/github/banner-preview.png",
+  "scope": "Repository presentation checks only; no new application/security-efficacy tests run."
+}

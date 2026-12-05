@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+  <title id="title">AEGIS — The Citadel of Trust</title>
+  <desc id="desc">An original black, silver and gold banner with a shield and fortified gate. Let agents think freely. Make every consequential action earn permission.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090b"/><stop offset=".6" stop-color="#15171b"/><stop offset="1" stop-color="#08090b"/></linearGradient>
+    <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".52" stop-color="#d6d8dd"/><stop offset="1" stop-color="#8c929e"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f2d999"/><stop offset=".48" stop-color="#bb9853"/><stop offset="1" stop-color="#816136"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#bb9853" stop-opacity=".12"/><stop offset="1" stop-color="#bb9853" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#d6d8dd" stroke-opacity=".028"/></pattern>
+  </defs>
+  <rect width="1600" height="460" rx="18" fill="url(#bg)"/>
+  <rect width="1600" height="460" rx="18" fill="url(#grid)"/>
+  <ellipse cx="275" cy="220" rx="440" ry="330" fill="url(#glow)"/>
+  <rect x="18.5" y="18.5" width="1563" height="423" rx="10" fill="none" stroke="#c3a369" stroke-opacity=".37"/>
+  <path d="M56 66V49h48M1496 49h48v17M56 394v17h48M1496 411h48v-17" fill="none" stroke="#d9bd83" stroke-width="2"/>
+  <g fill="none" stroke="#d0b77e" stroke-opacity=".12">
+    <path d="M1110 388V198a150 150 0 0 1 300 0v190M1146 388V198a114 114 0 0 1 228 0v190M1182 388V198a78 78 0 0 1 156 0v190"/>
+    <path d="M1060 388h400M1090 332h340M1090 276h340M1090 220h340"/>
+  </g>
+  <g transform="translate(111 101)">
+    <path d="M111 0 212 40v81c0 68-39 111-101 145C49 232 10 189 10 121V40Z" fill="#111316" stroke="url(#gold)" stroke-width="4"/>
+    <path d="M111 14 198 49v72c0 59-31 96-87 129-56-33-87-70-87-129V49Z" fill="none" stroke="#d7bd81" stroke-opacity=".28"/>
+    <path d="M63 89h96v21H63ZM72 68h17v21H72Zm31 0h17v21h-17Zm31 0h17v21h-17ZM74 111v83m74-83v83M99 111v68m25-68v68" stroke="url(#silver)" stroke-width="7"/>
+    <path d="M58 126h106M58 153h106" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M103 203h16" stroke="#e7d29d" stroke-width="3"/>
+  </g>
+  <text x="389" y="116" fill="#c9ae75" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="6">THE CITADEL OF TRUST</text>
+  <text x="379" y="247" fill="url(#silver)" font-family="Georgia,Times New Roman,serif" font-size="143" font-weight="700" letter-spacing="12">AEGIS</text>
+  <path d="M389 276H1005" stroke="url(#gold)" stroke-opacity=".65"/>
+  <text x="389" y="319" fill="#e0e0df" font-family="Arial,Helvetica,sans-serif" font-size="23">Let agents think freely.</text>
+  <text x="389" y="354" fill="#b5b7bd" font-family="Arial,Helvetica,sans-serif" font-size="23">Make every consequential action earn permission.</text>
+  <text x="389" y="404" fill="#bfa775" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="3.3">SCOPED AUTHORITY  /  EXACT APPROVAL  /  VERIFIABLE EFFECTS</text>
+</svg>

@@ -1,0 +1,4 @@
+.local/
+dist/
+src/web.js
+evidence/*.tmp

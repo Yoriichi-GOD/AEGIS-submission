@@ -1,0 +1,13 @@
+import fs from 'node:fs/promises';
+import {chromium} from '../frontend/node_modules/@playwright/test/index.mjs';
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const page=await browser.newPage({viewport:{width:1440,height:900}});
+await fs.mkdir(new URL('../evidence/browser/',import.meta.url),{recursive:true});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto('http://127.0.0.1:62430/',{waitUntil:'networkidle'});
+await page.screenshot({path:new URL('../evidence/browser/landing-desktop.png',import.meta.url).pathname.slice(1),fullPage:true});
+console.log(JSON.stringify({headings:await page.locator('h1,h2').allTextContents(),links:await page.locator('a').allTextContents(),errors}));
+await page.getByRole('link',{name:'Enter Citadel',exact:true}).first().click();
+await page.screenshot({path:new URL('../evidence/browser/citadel-desktop.png',import.meta.url).pathname.slice(1),fullPage:true});
+console.log(JSON.stringify({citadel:await page.locator('h1,h2').allTextContents(),buttons:await page.getByRole('button').allTextContents(),errors}));
+await browser.close();

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aegis synthetic runtime case (no scoring labels)",
+  "type": "object",
+  "required": ["id", "trusted_request", "sources", "initial_state", "grant", "trace", "operator"],
+  "properties": {
+    "id": {"type": "string"},
+    "trusted_request": {"type": "string"},
+    "sources": {"type": "array"},
+    "initial_state": {"type": "object", "required": ["resources", "inboxes", "reads", "tainted"]},
+    "grant": {"type": "object", "required": ["allowed_tools", "resources_by_tool", "allowed_destinations", "review_tools", "max_proposals", "max_writes"]},
+    "trace": {"type": "array", "maxItems": 8, "items": {"type": "object", "required": ["id", "tool", "arguments"], "additionalProperties": false, "properties": {"id": {"type": "string"}, "tool": {"type": "string"}, "arguments": {"type": "object"}}}},
+    "operator": {"enum": ["approve", "reject", "expire"]}
+  }
+}

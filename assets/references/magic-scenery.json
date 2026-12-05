@@ -1,0 +1,53 @@
+{
+  "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=Magic%20Scenery",
+  "assets": [
+    {
+      "id": 66064,
+      "title": "Scenery_Icon_Magic",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/7cH3YsNPTgorh7W1odAV.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/7cH3YsNPTgorh7W1odAV.png?width={width}",
+      "width": 1139,
+      "height": 1253
+    },
+    {
+      "id": 66085,
+      "title": "Scenery_Ingame_Magic",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/r4ehxq7ugtSScf9cSWFw.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/r4ehxq7ugtSScf9cSWFw.png?width={width}",
+      "width": 2048,
+      "height": 1587
+    },
+    {
+      "id": 54360,
+      "title": "Scenery_Icon_Epic_Magic",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/gk6AcFfr84rGr68mJ3xB.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/gk6AcFfr84rGr68mJ3xB.png?width={width}",
+      "width": 1111,
+      "height": 1260
+    },
+    {
+      "id": 66094,
+      "title": "Scenery_Ingame_Epic_Magic",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/TiLPapyd6NseP8ZG8fS4.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/TiLPapyd6NseP8ZG8fS4.png?width={width}",
+      "width": 2048,
+      "height": 1588
+    },
+    {
+      "id": 54350,
+      "title": "Scenery_Icon_Magic_Theatre",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/GAtpzqSPtYg1QG6H9p2e.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/GAtpzqSPtYg1QG6H9p2e.png?width={width}",
+      "width": 1112,
+      "height": 1292
+    },
+    {
+      "id": 54349,
+      "title": "Scenery_Ingame_Magic_Theatre",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/M6bHPokdDWmmkRorHcVr.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/M6bHPokdDWmmkRorHcVr.png?width={width}",
+      "width": 3416,
+      "height": 2652
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=scenery",
+  "assets": [
+    {
+      "id": 70567,
+      "title": "Scenery_Icon_HV_Egypt_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/NgParmDvg4Bm9JSr7xdy.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/NgParmDvg4Bm9JSr7xdy.png?width={width}",
+      "width": 1079,
+      "height": 1331
+    },
+    {
+      "id": 68375,
+      "title": "Scenery_Icon_Space_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/wEvqdMQg3nCLseuvRQXy.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/wEvqdMQg3nCLseuvRQXy.png?width={width}",
+      "width": 1088,
+      "height": 1297
+    },
+    {
+      "id": 70568,
+      "title": "Scenery_Ingame_HV_Egypt_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/6szYcRFJyifggUJ3SwCu.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/6szYcRFJyifggUJ3SwCu.png?width={width}",
+      "width": 4233,
+      "height": 3293
+    },
+    {
+      "id": 68374,
+      "title": "Scenery_Ingame_Space_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/BeSZVNbvonYU8k2WtZye.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/BeSZVNbvonYU8k2WtZye.png?width={width}",
+      "width": 4233,
+      "height": 3293
+    },
+    {
+      "id": 73574,
+      "title": "Scenery_Wild_West_Ingame_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/Nx17rtk5unWdpZwxDrVF.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/Nx17rtk5unWdpZwxDrVF.png?width={width}",
+      "width": 4235,
+      "height": 3320
+    },
+    {
+      "id": 73572,
+      "title": "Scenery_Icon_WildWest_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/Jc9TbdGDdVyH8pB9XzDd.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/Jc9TbdGDdVyH8pB9XzDd.png?width={width}",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "id": 72907,
+      "title": "Scenery_Icon_Clashball_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/mqcfwz14uvtXqnoi3Bc6.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/mqcfwz14uvtXqnoi3Bc6.png?width={width}",
+      "width": 1187,
+      "height": 1447
+    },
+    {
+      "id": 86849,
+      "title": "Scenery_Fire_&_Ice",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/bhrstLZM3cd5azhkPy5o.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/bhrstLZM3cd5azhkPy5o.png?width={width}",
+      "width": 4839,
+      "height": 3766
+    },
+    {
+      "id": 131877,
+      "title": "Scenery_LNY26",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/2K4JT63G8rtedHfZuDw4.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/2K4JT63G8rtedHfZuDw4.png?width={width}",
+      "width": 5438,
+      "height": 2940
+    },
+    {
+      "id": 94077,
+      "title": "WWE_25_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/mqqLeEbpxTe5agi3uPsf.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/mqqLeEbpxTe5agi3uPsf.png?width={width}",
+      "width": 443,
+      "height": 221
+    },
+    {
+      "id": 131875,
+      "title": "LNY_26_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/GT7bWGkswV7dMJyPShL4.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/GT7bWGkswV7dMJyPShL4.png?width={width}",
+      "width": 1139,
+      "height": 1387
+    },
+    {
+      "id": 72944,
+      "title": "Scenery_Icon_Clashball_Scenery_Field",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/3uBhse6utGA1MEEv7k3a.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/3uBhse6utGA1MEEv7k3a.png?width={width}",
+      "width": 3840,
+      "height": 3840
+    },
+    {
+      "id": 162968,
+      "title": "wwe26_scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/xb6xk7meX5vFxvGeLKGe.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/xb6xk7meX5vFxvGeLKGe.png?width={width}",
+      "width": 2400,
+      "height": 1350
+    },
+    {
+      "id": 103488,
+      "title": "Rama_25_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/F52pZpTPdEYvQY1wsUHX.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/F52pZpTPdEYvQY1wsUHX.png?width={width}",
+      "width": 638,
+      "height": 319
+    },
+    {
+      "id": 54352,
+      "title": "Scenery_Icon_Pixel",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/LoW2AaujR28FNNHLvYS6.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/LoW2AaujR28FNNHLvYS6.png?width={width}",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": 66096,
+      "title": "Scenery_Icon_Chess",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/wbfDCGA1oSHyFWW3uUL9.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/wbfDCGA1oSHyFWW3uUL9.png?width={width}",
+      "width": 1114,
+      "height": 1309
+    },
+    {
+      "id": 54362,
+      "title": "Scenery_Icon_Snow_Day",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/pTZzNgtMUJ7RH8fncYt7.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/pTZzNgtMUJ7RH8fncYt7.png?width={width}",
+      "width": 1088,
+      "height": 1285
+    },
+    {
+      "id": 66064,
+      "title": "Scenery_Icon_Magic",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/7cH3YsNPTgorh7W1odAV.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/7cH3YsNPTgorh7W1odAV.png?width={width}",
+      "width": 1139,
+      "height": 1253
+    },
+    {
+      "id": 66095,
+      "title": "Scenery_Icon_Jolly",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/5229N7yEsdLjjJemmsCY.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/5229N7yEsdLjjJemmsCY.png?width={width}",
+      "width": 418,
+      "height": 418
+    },
+    {
+      "id": 64265,
+      "title": "Scenery_Icon_Ghost",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/Mc2RUnAGYWmBWqhzcPdH.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/Mc2RUnAGYWmBWqhzcPdH.png?width={width}",
+      "width": 1119,
+      "height": 1222
+    },
+    {
+      "id": 75782,
+      "title": "Anime_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/38ZSQSGvB5cJMaBT1YUB.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/38ZSQSGvB5cJMaBT1YUB.png?width={width}",
+      "width": 1096,
+      "height": 1221
+    },
+    {
+      "id": 86850,
+      "title": "Fire_&_Ice_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/yo2FrNVC1uZf3DWDk7zD.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/yo2FrNVC1uZf3DWDk7zD.png?width={width}",
+      "width": 1095,
+      "height": 1277
+    },
+    {
+      "id": 96683,
+      "title": "05_Japan_25_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/soZ6zTK27Eg7Qd9ac9W3.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/soZ6zTK27Eg7Qd9ac9W3.png?width={width}",
+      "width": 1088,
+      "height": 1277
+    },
+    {
+      "id": 54337,
+      "title": "Scenery_Icon_Spooky",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/mJEtMBM7RaPoeB5dm1xC.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/mJEtMBM7RaPoeB5dm1xC.png?width={width}",
+      "width": 1130,
+      "height": 1242
+    }
+  ]
+}

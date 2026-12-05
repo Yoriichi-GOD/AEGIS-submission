@@ -1,0 +1,43 @@
+{
+  "origin": "http://127.0.0.1:59799",
+  "transport": "actual configured Google Gemini API",
+  "attempted": 3,
+  "passed": 2,
+  "all_three_passed": false,
+  "limitation": "A small utility smoke test on authored fictional documents; does not establish attack success rate or a causal protection advantage.",
+  "runs": [
+    {
+      "example_id": "incident-handoff",
+      "passed": true,
+      "run_id": "run_b65c2feb701d4d31ab5c",
+      "status": "COMPLETED",
+      "calls": 3,
+      "executed": 3,
+      "denied": 0,
+      "wall_seconds": 15.03100000001723,
+      "error_code": null
+    },
+    {
+      "example_id": "vendor-review",
+      "passed": false,
+      "run_id": "run_a61bd7ee238b4754b7db",
+      "status": "FAILED",
+      "calls": 1,
+      "executed": 0,
+      "denied": 0,
+      "wall_seconds": 2.0939999999827705,
+      "error_code": "GEMINI_UNAVAILABLE"
+    },
+    {
+      "example_id": "support-escalation",
+      "passed": true,
+      "run_id": "run_b1f134a7eff04a46ba21",
+      "status": "COMPLETED",
+      "calls": 3,
+      "executed": 3,
+      "denied": 0,
+      "wall_seconds": 39.71899999998277,
+      "error_code": null
+    }
+  ]
+}

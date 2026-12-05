@@ -1,0 +1,25 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.jpg binary
+*.pptx binary
+*.pdf binary
+*.woff2 binary
+*.otf binary
+# Frozen evidence must retain its measured byte representation (including CSV CRLF).
+evidence/** -text -whitespace
+fixtures/final/** -text
+# Public evaluation summary is an exact exported evidence artifact.
+frontend/public/data/** -text -whitespace
+# Keep authored SVG asset bytes identical to the rendered, hashed local inputs.
+frontend/public/art/*.svg -text -whitespace
+# Hash-bound safe JSON model weights/statuses retain their evaluated bytes.
+models/*.json -text -whitespace
+backend/policy.freeze.json -text -whitespace
+
+# Preserve pinned experiment metadata and upstream model documents byte-for-byte.
+models/calibrated-semantic-v1/** -text -whitespace
+models/local-operator/** -text -whitespace
+
+# Preserve README asset provenance and exact capture manifests.
+docs/github/** -text -whitespace

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model_sha256": "e0b79a10ac08d8f6dc51e6e99b835745ac1a7bad4172b39e0d3622f7841f1e60",
+  "status": "RESEARCH_ONLY",
+  "experiment": "evidence/detector/v2/run-20261128T175222072176Z",
+  "promotion_gates": {
+    "new_recall_at_least_70pct": false,
+    "new_fpr_at_most_10pct": true,
+    "new_f1_above_baseline": true,
+    "seen_notinject_fpr_at_most_10pct": false,
+    "zero_errors": true,
+    "json_parity": true
+  }
+}

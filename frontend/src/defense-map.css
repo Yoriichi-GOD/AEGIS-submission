@@ -1,0 +1,64 @@
+/* Official image bytes stay intact. The sprite viewport hides transparent export padding. */
+.citadel-map.official-village{aspect-ratio:1000/680;min-height:0;flex:none;isolation:isolate;background:#3c5030;overflow:hidden}
+.official-village>.village-terrain{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;transform:scale(1.5);transform-origin:50% 35%;filter:brightness(.86);pointer-events:none;user-select:none}
+.official-village:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:0;box-shadow:inset 0 -35px 55px #0c160e45}
+.official-building-art{position:relative;display:block;overflow:hidden;flex:none;pointer-events:none;user-select:none}
+.official-building-art>img{position:absolute;display:block;max-width:none;height:auto;pointer-events:none;user-select:none}
+.official-village .building{width:12.5%;min-width:80px;position:absolute;transform:translate(-50%,-50%);align-items:center;gap:0;padding:5px 3px 0;white-space:normal;background:transparent;border:0;border-radius:8px;box-shadow:none;z-index:2;color:#eee;isolation:isolate;transition:none}
+.official-village .building:hover,.official-village .building.selected{background:transparent;border:0;color:#eee;box-shadow:none}
+.official-village .building:active{transform:translate(-50%,-50%)}
+.official-village .building>.official-building-art{width:92%;margin-bottom:5px;filter:drop-shadow(3px 7px 4px #14210e88);transform-origin:center bottom;transition:transform 180ms cubic-bezier(.23,1,.32,1)}
+.official-village .building-keep>.official-building-art{width:110%}
+.official-village .building-tower>.official-building-art{width:68%}
+.official-village .building-council>.official-building-art{width:60%}
+.official-village .building-training>.official-building-art{width:85%}
+.official-village .building:before{content:'';position:absolute;width:92%;height:25%;left:4%;bottom:34%;border:2px solid transparent;border-radius:50%;background:transparent;transform:rotate(-8deg);z-index:-1;pointer-events:none}
+.official-village .building.selected:before{border-color:#ffe093;background:#fac54b26;box-shadow:0 3px 9px #17210f66}
+.official-village .building strong{position:relative;display:block;max-width:100%;font-size:12px;line-height:1.3;font-weight:600;color:#eee9df;background:#171911ed;border:1px solid #b3a17b;padding:4px 9px;border-radius:4px;text-align:center;box-shadow:0 3px 5px #1b261b40}
+.official-village .building small{display:block;margin-top:3px;padding:3px 6px;max-width:140%;font-size:10px;line-height:1.3;color:#ddd7c7;background:#171911ed;border-radius:3px;text-align:center;white-space:nowrap}
+.official-village .building.selected strong{background:#f3c263;border-color:#ffe1a2;color:#251b0e}
+.official-village .building:focus-visible{outline:3px solid #ffe1a2;outline-offset:4px;background:#15211166}
+.control-inspector>.official-building-art{width:108px;max-height:135px;margin:0 0 20px;filter:drop-shadow(3px 6px 5px #0005)}
+.control-inspector>.official-building-art>img{max-width:none}
+.map-mobile-list .official-building-art{width:46px;margin-right:0;max-height:58px}
+.map-footer .map-credit{font-size:10px;color:#bdb49e;text-decoration:underline;text-underline-offset:3px}
+@media(hover:hover) and (pointer:fine){.official-village .building:hover>.official-building-art{transform:translateY(-3px)}.official-village .building:hover strong{border-color:#ffe1a2;color:#ffe0a3}.official-village .building.selected:hover strong{color:#251b0e}}
+@media(max-width:1100px){.official-village .building strong{font-size:11px}.official-village .building small{font-size:9px}}
+@media(max-width:700px){.citadel-map.official-village{display:none}.map-mobile-list{display:flex;flex-direction:column;padding:16px;gap:8px}.map-mobile-list>button{display:flex;align-items:center;gap:14px;min-height:75px;padding:11px 15px;border:1px solid #575448;border-radius:7px;background:#252820;color:#e6e4da;text-align:left}.map-mobile-list>button>span:not(.official-building-art){display:block}.map-mobile-list>button small{display:block;margin-top:4px;font-size:11px}.map-mobile-list>button>svg:last-child{margin-left:auto}.map-mobile-list>button[aria-pressed=true]{background:#554126;border-color:#ae8c4e;color:#ffe6ad}.control-inspector>.official-building-art{width:100px}}
+@media(prefers-reduced-motion:reduce){.official-village .building>.official-building-art{transition:none}.official-village .building:hover>.official-building-art{transform:none}}
+
+/* Fortifications and controls share tile coordinates and painter's-order depth. */
+.base-ground{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.base-clearing{fill:#685c3522;stroke:#4c552933;stroke-width:16;stroke-linejoin:round}
+.base-courtyard{fill:#7b883b15;stroke:#b2a65b22;stroke-width:3}
+.base-courtyard.core-courtyard{fill:#a0905d33;stroke:#e2cd8e66;stroke-width:2}
+.base-entry-shadow{fill:none;stroke:#5b512d55;stroke-width:29;stroke-linecap:round}
+.base-entry-path{fill:none;stroke:#c2aa734d;stroke-width:22;stroke-linecap:round;stroke-dasharray:7 2}
+.building-foundation{fill:#675c3755;stroke:#b1a16e44;stroke-width:1.2}
+.keep-foundation{fill:#a3996b88;stroke:#c9b98688;stroke-width:2}
+.base-selected-tile{fill:#f8cf6540;stroke:#ffe296;stroke-width:2.2;stroke-linejoin:round}
+.base-wall{position:absolute;width:3%;aspect-ratio:47/60;transform:translate(-50%,-100%);pointer-events:none;user-select:none;filter:drop-shadow(1px 2px 1px #17200f70)}
+.base-wall>span{display:block;position:relative;width:100%;height:100%;overflow:hidden;pointer-events:none}
+.base-wall img{position:absolute;width:159.5745%;max-width:none;height:auto;left:-29.7872%;top:-8.3333%;pointer-events:none}
+.base-wall-torch{width:3.2%;aspect-ratio:108/198}
+.base-wall-torch img{width:268.5185%;left:-84.2593%;top:-23.2323%}
+.fortified-base .building{min-width:0;min-height:0;display:block;transform:translate(-50%,-100%);padding:0;border-radius:3px;isolation:auto}
+.fortified-base .building:active{transform:translate(-50%,-100%)}
+.fortified-base .building:before{display:none}
+.fortified-base .building>.official-building-art{width:100%;margin:0;filter:drop-shadow(2px 4px 2px #16230e80);transition:filter 150ms ease}
+.fortified-base .building strong,.fortified-base .building small{display:none}
+.base-labels{position:absolute;inset:0;z-index:1001;pointer-events:none}
+.base-label{position:absolute;transform:translate(-50%,2px);width:max-content;padding:2px 5px;font-size:10px;line-height:1.2;font-weight:600;white-space:nowrap;color:#eee9df;background:#202318ef;border:1px solid #a49a6b99;border-radius:3px;box-shadow:0 2px 3px #17220f55;pointer-events:none}
+.base-label.selected{background:#f3c263;border-color:#ffe2a3;color:#251b0e}
+.fortified-base .building:focus-visible{z-index:1000!important;outline:3px solid #ffe1a2;outline-offset:4px;background:transparent}
+@media(hover:hover) and (pointer:fine){.fortified-base .building:hover{z-index:1000!important}.fortified-base .building:hover>.official-building-art{transform:none;filter:drop-shadow(2px 4px 2px #16230e80) brightness(1.1)}}
+@media(max-width:1100px){.base-label{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.fortified-base .building>.official-building-art{transition:none}}
+
+/* The source render's ground center, rather than its alpha-box bottom, is the anchor. */
+.reference-base .base-wall{width:2.5067%;transform:translate(-48.9362%,-78.3333%)}
+.reference-base .base-scenery{display:block;position:absolute;pointer-events:none;user-select:none;filter:drop-shadow(2px 3px 2px #16230e60)}
+.reference-base .base-scenery>.official-building-art{width:100%}
+.reference-base .building-foundation{fill:#655e3540;stroke:#b2a76f66;stroke-width:.8}
+.reference-base .base-courtyard{fill:#7b883b0a;stroke:#b2a65b0f}
+.reference-base .core-courtyard{fill:#a0905d18;stroke:#e2cd8e33}

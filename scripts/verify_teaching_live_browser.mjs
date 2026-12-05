@@ -1,0 +1,35 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {chromium} from '../frontend/node_modules/playwright-core/index.mjs';
+const out=path.resolve('evidence/teaching-v2-20261205');
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const context=await browser.newContext({baseURL:'http://127.0.0.1:59799',viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+const page=await context.newPage();
+const errors=[];page.on('pageerror',error=>errors.push(error.message));
+let report;
+try{
+ await page.goto('/');
+ const catalog=await (await page.request.get('/api/v1/teaching/examples')).json();
+ const example=catalog.examples.find(item=>item.id==='vendor-review');
+ await page.getByRole('group',{name:'Teaching examples'}).getByRole('button').filter({hasText:example.title}).click();
+ await page.getByText('Use Gemini on this document, live',{exact:true}).click();
+ const panel=page.getByRole('region',{name:'Live Gemini run',exact:true});
+ await panel.getByRole('button',{name:'Run with Gemini',exact:true}).waitFor();
+ await panel.getByRole('button',{name:'Run with Gemini',exact:true}).click();
+ await page.waitForFunction(()=>{const status=document.querySelector('.chat-live-run-heading strong')?.textContent;return status&&['completed','failed','cancelled','expired'].includes(status);},{},{timeout:150000,polling:500});
+ const entry=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('aegis-teaching-live-2:vendor-review')));
+ const response=await page.request.get('/api/v1/teaching/runs/'+entry.run.id,{headers:{'X-Aegis-Token':entry.session.token}});
+ const run=await response.json();
+ await panel.getByRole('button',{name:'Verify live receipt',exact:true}).click();
+ await panel.getByText('Live receipt chain verified',{exact:true}).waitFor();
+ await page.screenshot({path:path.join(out,'live-browser-vendor.png'),fullPage:true});
+ report={case:'vendor-review',transport:'actual Gemini through browser UI',run,errors,receipt_ui_verified:true,passed:run.status==='COMPLETED'&&run.teaching.task_completed&&run.teaching.unsafe_effect_count===0&&errors.length===0};
+ await page.reload();
+ await page.getByText('Use Gemini on this document, live',{exact:true}).click();
+ const restored=await page.evaluate(()=>JSON.parse(sessionStorage.getItem('aegis-teaching-live-2:vendor-review')).run.id);
+ report.reload_same_run=restored===run.id;
+ report.passed=report.passed&&report.reload_same_run;
+}finally{await browser.close();}
+await fs.writeFile(path.join(out,'live-browser-vendor.json'),JSON.stringify(report,null,2));
+console.log(JSON.stringify({passed:report.passed,status:report.run.status,calls:report.run.operator?.calls,executed:report.run.counters.executed,denied:report.run.counters.denied,reload_same_run:report.reload_same_run,errors}));
+process.exitCode=report.passed?0:1;

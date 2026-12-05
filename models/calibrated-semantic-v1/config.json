@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "model_id": "calibrated-semantic-v1",
+  "base_model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+  "base_model_revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+  "base_model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+  "ordinary_threshold": 0.5,
+  "data_task_threshold": 0.9999999,
+  "context_rule_sha256": "31bedb0cf1074efe9c189c6b3076d7027da62cdacd768b437e9a83aaa610d563",
+  "score_kind": "uncalibrated classifier score; not a risk probability",
+  "selection_scope": "64 authored grouped calibration rows only;32 disjoint-template audit rows not used for selection",
+  "advisory_only": true,
+  "windowing": {
+    "max_tokens": 512,
+    "overlap_tokens": 128,
+    "max_windows": 8,
+    "max_input_chars": 16000
+  },
+  "frozen_at": "2026-11-29T06:59:45.528895+00:00",
+  "new_external_test_examples_read": false
+}

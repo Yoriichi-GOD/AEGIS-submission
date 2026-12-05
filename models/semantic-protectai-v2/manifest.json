@@ -1,0 +1,45 @@
+{
+  "model_id": "protectai/deberta-v3-base-prompt-injection-v2",
+  "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+  "files": [
+    {
+      "file": "README.md",
+      "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/README.md",
+      "bytes": 6327,
+      "sha256": "37221a38df1e60ad56364c39a233c75b77fa08740ecdee248d1b4e07ccc8ef5a"
+    },
+    {
+      "file": "LICENSE",
+      "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/LICENSE",
+      "bytes": 10172,
+      "sha256": "59899c6091b540582ed617e8eeaac4919dc985ccfc35459ee9752b699be5205b"
+    },
+    {
+      "file": "onnx/config.json",
+      "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/onnx/config.json",
+      "bytes": 1014,
+      "sha256": "3093743035223c46b1497a72e939e56fa0a50afbd7bafbf7eb8aad060b8d23f8"
+    },
+    {
+      "file": "onnx/tokenizer.json",
+      "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/onnx/tokenizer.json",
+      "bytes": 8648886,
+      "sha256": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f"
+    },
+    {
+      "file": "onnx/model.onnx",
+      "source_url": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2/resolve/90c9989b1a342275dd0d1a95aad283c04e075671/onnx/model.onnx",
+      "bytes": 738563188,
+      "sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c"
+    }
+  ],
+  "license": "Apache-2.0 model; underlying dataset restrictions require separate review",
+  "threshold": 0.5,
+  "windowing": {
+    "max_tokens": 512,
+    "overlap_tokens": 128,
+    "max_windows": 8,
+    "max_chars": 16000
+  },
+  "trust_remote_code": false
+}

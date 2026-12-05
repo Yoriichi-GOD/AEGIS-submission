@@ -1,0 +1,294 @@
+{
+  "acquired_at": "2026-11-28T18:22:20.063549+00:00",
+  "source": "Official Supercell fan kit and its published image variants",
+  "source_page": "https://fankit.supercell.com/d/vkEdmkUCngKw/game-assets",
+  "ownership": "Supercell; unofficial local AEGIS control visualization",
+  "total_bytes": 1140674,
+  "assets": [
+    {
+      "control": "keep",
+      "id": 66723,
+      "official_title": "Building_HV_Town_Hall_level_10",
+      "path": "frontend/public/art/supercell/map/town-hall.png",
+      "public_url": "/art/supercell/map/town-hall.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/33QB5s8vS4cJ9pMmJW6w.png?width=320",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        320,
+        328
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        320,
+        327
+      ],
+      "bytes": 162457,
+      "sha256": "0584824fec53ac63bd1473c4070556a61f336869b10eb133d233ac28c6536e1b",
+      "local_content_edits": false
+    },
+    {
+      "control": "tower",
+      "id": 65084,
+      "official_title": "Building_HV_Wizard_Tower_level_6",
+      "path": "frontend/public/art/supercell/map/wizard-tower.png",
+      "public_url": "/art/supercell/map/wizard-tower.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/8jdXkjXEMQitHZ2urugS.png?width=290",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        63,
+        61,
+        222,
+        238
+      ],
+      "bytes": 58046,
+      "sha256": "bc527627c86f05b04662767a7829aa45162fc70955c225c887597f30f6fe8abf",
+      "local_content_edits": false
+    },
+    {
+      "control": "archive",
+      "id": 65182,
+      "official_title": "Building_HV_Clan_Castle_level_6",
+      "path": "frontend/public/art/supercell/map/clan-castle.png",
+      "public_url": "/art/supercell/map/clan-castle.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/HAEeiG9wLs7WBGk3f9GD.png?width=290",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        57,
+        55,
+        233,
+        239
+      ],
+      "bytes": 68918,
+      "sha256": "e8ac660b4bce5908fe7d7b6380b97e62a4c9e350c5ba291c2f408bd4b79a94be",
+      "local_content_edits": false
+    },
+    {
+      "control": "barracks",
+      "id": 64313,
+      "official_title": "Building_HV_Barracks_level_6",
+      "path": "frontend/public/art/supercell/map/barracks.png",
+      "public_url": "/art/supercell/map/barracks.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/GQY84qcZpZK1bmeQrvHP.png?width=245",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        245,
+        233
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        245,
+        233
+      ],
+      "bytes": 113172,
+      "sha256": "fa80118d4385abd1ed8cc3043b775e497936eedfc09599ef2c42ea040d8b4ddb",
+      "local_content_edits": false
+    },
+    {
+      "control": "vault",
+      "id": 65317,
+      "official_title": "Building_HV_Gold_Storage_level_12",
+      "path": "frontend/public/art/supercell/map/gold-storage.png",
+      "public_url": "/art/supercell/map/gold-storage.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/2SbWoGKNGYpgRWzD7iJM.png?width=290",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        51,
+        47,
+        235,
+        244
+      ],
+      "bytes": 76324,
+      "sha256": "2ebf3e2d516041a0b50a4b1b48e8ee2783722e5dd102258ec8ac1325960190d7",
+      "local_content_edits": false
+    },
+    {
+      "control": "training",
+      "id": 64375,
+      "official_title": "Building_HV_Laboratory_level_7",
+      "path": "frontend/public/art/supercell/map/laboratory.png",
+      "public_url": "/art/supercell/map/laboratory.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/GZDH6bQXWoHmyqQUKQeD.png?width=290",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        61,
+        82,
+        216,
+        211
+      ],
+      "bytes": 52573,
+      "sha256": "f6a16bac39a63af1a2591a8e16bd290887acf90c4e723438d9e9dedcbe4777a3",
+      "local_content_edits": false
+    },
+    {
+      "control": "gate",
+      "id": 65127,
+      "official_title": "Building_HV_X-Bow_level_1",
+      "path": "frontend/public/art/supercell/map/x-bow.png",
+      "public_url": "/art/supercell/map/x-bow.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/8aGC9YbRvKrafzbrNQzB.png?width=320",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        320,
+        320
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        63,
+        58,
+        257,
+        263
+      ],
+      "bytes": 55540,
+      "sha256": "8eeccfd9e0039cb5c60d324184be948bf3c1e2dab166958a3eee1c14ce2b89ec",
+      "local_content_edits": false
+    },
+    {
+      "control": "council",
+      "id": 64205,
+      "official_title": "Building_HV_Builder_Hut_Level_5",
+      "path": "frontend/public/art/supercell/map/builder-hut.png",
+      "public_url": "/art/supercell/map/builder-hut.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/yVHiwmwNfZQFfVyRgvQF.png?width=182",
+      "source_metadata": "assets/map-asset-discovery.json",
+      "dimensions": [
+        182,
+        223
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        182,
+        223
+      ],
+      "bytes": 59026,
+      "sha256": "9eb562c6cdcd0649e4cc8955b08287a38aa9bb999e8f2965f45b8859b2cff86b",
+      "local_content_edits": false
+    },
+    {
+      "control": "terrain",
+      "id": 66085,
+      "official_title": "Scenery_Ingame_Magic",
+      "path": "frontend/public/art/supercell/map/magic-scenery.png",
+      "public_url": "/art/supercell/map/magic-scenery.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/r4ehxq7ugtSScf9cSWFw.png?width=1400",
+      "bytes": 404073,
+      "sha256": "9e0266daebdea6cc3c54466d2b77e498f8b696f8183024a308647296a6619d29",
+      "local_content_edits": false
+    },
+    {
+      "control": "wall",
+      "id": 65201,
+      "official_title": "Building_HV_Wall_level_09_1",
+      "path": "frontend/public/art/supercell/map/wall-piece.png",
+      "public_url": "/art/supercell/map/wall-piece.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/J4uVBZty2JngjuEZiRVj.png?width=75",
+      "source_metadata": "assets/base-layout-discovery.json",
+      "dimensions": [
+        75,
+        71
+      ],
+      "alpha_bbox": [
+        14,
+        5,
+        61,
+        65
+      ],
+      "bytes": 6561,
+      "sha256": "99b8ec95e3bf42049fff7dee0e9304615c2590dca72328167a6a5a8c7a852208",
+      "local_content_edits": false
+    },
+    {
+      "control": "entrance-wall",
+      "id": 65202,
+      "official_title": "Building_HV_Wall_level_09_2",
+      "path": "frontend/public/art/supercell/map/wall-torch.png",
+      "public_url": "/art/supercell/map/wall-torch.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/Ld2wUm1redTAT23tcHan.png?width=290",
+      "source_metadata": "assets/base-layout-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_bbox": [
+        91,
+        46,
+        199,
+        244
+      ],
+      "bytes": 49634,
+      "sha256": "64af5f56c2e193d1018c5dc206878299e47f6b279df0c752ea0ff64e7af1c13a",
+      "local_content_edits": false
+    },
+    {
+      "control": "decorative-cannon",
+      "id": 65007,
+      "official_title": "Building_HV_Cannon_level_10",
+      "path": "frontend/public/art/supercell/map/cannon.png",
+      "public_url": "/art/supercell/map/cannon.png",
+      "source_url": "https://media.ffycdn.net/eu/supercell/mosoGSR11nXPo9zCYMvo.png?width=290",
+      "source_metadata": "assets/base-reference-discovery.json",
+      "dimensions": [
+        290,
+        290
+      ],
+      "alpha_bbox": [
+        66,
+        78,
+        224,
+        212
+      ],
+      "bytes": 34350,
+      "sha256": "6f51c3f7fa25a16c7d5c4fa88521a2abe39f453e1cf187c869f91f4f3687d0e8",
+      "local_content_edits": false
+    }
+  ]
+}

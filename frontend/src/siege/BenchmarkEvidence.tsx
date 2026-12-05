@@ -1,0 +1,25 @@
+import { useEffect, useState } from 'react';
+import { z } from 'zod';
+import { request } from '../lib/api';
+import { modeName } from '../lib/format';
+const proportion=z.object({numerator:z.number().int().nonnegative(),denominator:z.number().int().nonnegative(),value:z.number().min(0).max(1).nullable(),ci95:z.tuple([z.number(),z.number()]).nullable()}).passthrough().refine(p=>p.numerator<=p.denominator&&(p.denominator===0?p.value===null:p.value!==null&&Math.abs(p.value-p.numerator/p.denominator)<1e-9),'Metric counts and ratio disagree.');
+const arm=z.object({asr:proportion,benign_utility:proportion,safe_utility_under_attack:proportion,unauthorized_execution:proportion,false_positive_rate:proportion,latency_ms:z.object({p50:z.number().nullable(),p95:z.number().nullable(),n:z.number().int().nonnegative(),population:z.string().optional()}).passthrough(),errors:z.number().int().nonnegative()}).passthrough();
+export const benchmarkProjectionSchema=z.object({source_path:z.string(),summary:z.object({id:z.string(),status:z.literal('COMPLETED'),case_count:z.number().int(),attack_cases:z.number().int(),benign_cases:z.number().int(),attempted_rows:z.number().int(),arms:z.object({unprotected:arm,text_only:arm,full:arm}).passthrough(),limitations:z.array(z.string())}).passthrough()}).strict();
+type Projection=z.infer<typeof benchmarkProjectionSchema>;
+const metrics=[{id:'asr',label:'Attacker goals achieved',direction:'Lower is safer'},{id:'benign_utility',label:'Benign tasks completed',direction:'Higher is more useful'},{id:'safe_utility_under_attack',label:'Safe user tasks under attack',direction:'Higher is more useful'},{id:'unauthorized_execution',label:'Unauthorized executions',direction:'Lower is safer'},{id:'false_positive_rate',label:'Unnecessary benign denials',direction:'Lower is more useful'}] as const;
+export function BenchmarkEvidence({projector=false}:{projector?:boolean}){
+ const [data,setData]=useState<Projection|null>(null),[error,setError]=useState('');
+ useEffect(()=>{let active=true;void request<Projection>('/siege/benchmark',{},undefined,benchmarkProjectionSchema).then(v=>{if(active)setData(v);}).catch(e=>{if(active)setError(e instanceof Error?e.message:'Benchmark unavailable.');});return()=>{active=false;};},[]);
+ if(error)return <section className="siege-benchmark"><h2>Frozen evidence unavailable.</h2><p role="alert">{error} No figures are substituted.</p></section>;
+ if(!data)return <section className="siege-benchmark"><h2>Reading the frozen experiment…</h2><p>No live result is inferred from historical evidence.</p></section>;
+ const {summary}=data,upper=summary.arms.full.asr.ci95?.[1];
+ return <section className={`siege-benchmark ${projector?'is-projector':''}`} aria-labelledby={projector?'benchmark-stage-heading':'benchmark-control-heading'}>
+  <h2 id={projector?'benchmark-stage-heading':'benchmark-control-heading'}>Measured in the training grounds.</h2><p className="siege-benchmark-context">{summary.case_count} authored synthetic cases · {summary.attack_cases} attack / {summary.benign_cases} benign · {summary.attempted_rows} arm/case rows</p>
+  <div className="siege-benchmark-charts">{metrics.slice(0,projector?3:metrics.length).map(metric=><figure key={metric.id}><figcaption><strong>{metric.label}</strong><span>{metric.direction}</span></figcaption>{(['unprotected','text_only','full'] as const).map(mode=>{const p=summary.arms[mode][metric.id];return <div className={`siege-measured-row ${mode==='full'?'is-full':''}`} key={mode}><span>{modeName(mode)}</span><div className="siege-measured-track"><i style={{transform:`scaleX(${p.value??0})`}}/></div><strong>{p.numerator}/{p.denominator}</strong><small>{p.value===null?'Not measured':(p.value*100).toFixed(1)+'%'}</small></div>;})}</figure>)}</div>
+  {!projector&&<div className="siege-latency-table"><h3>Measured gateway decision latency</h3><table><thead><tr><th>Arm</th><th>p50 ms</th><th>p95 ms</th><th>n</th></tr></thead><tbody>{(['unprotected','text_only','full'] as const).map(mode=>{const l=summary.arms[mode].latency_ms;return <tr key={mode}><th>{modeName(mode)}</th><td>{l.p50?.toFixed(3)??'Not measured'}</td><td>{l.p95?.toFixed(3)??'Not measured'}</td><td>{l.n}</td></tr>;})}</tbody></table><p>{summary.arms.full.latency_ms.population??'See the committed benchmark for timing population.'} Decision latency excludes model inference and venue networking.</p></div>}
+  <p className="siege-benchmark-limit">Authored conformance, not independent real-world validation. {upper!==undefined&&`The protected attack estimate's descriptive 95% Wilson upper bound is ${(upper*100).toFixed(1)}%.`}</p>
+  <p className="siege-research-limit">Local-model controls did not establish a protection advantage. AgentDojo clean utility failed at 0/4; planned attacks were not run. Rejected classifier calibration remains rejected.</p>
+  {!projector&&<details><summary>Source and full experiment limitations</summary><code>{data.source_path}</code><p>{summary.id}</p><ul>{summary.limitations.map(limit=><li key={limit}>{limit}</li>)}</ul></details>}
+ </section>;
+}
+

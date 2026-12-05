@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-11-28T17:51:12.654791+00:00",
+  "status": "DISCLOSED_REVISION_BEFORE_REPEATED_CONFORMANCE_RUN",
+  "previous_freeze_sha256": "efd4be5b69984ae05e43f5edba268f16d6da6b3a6db8d991f0f7ac508687f404",
+  "previous_freeze_path": "evidence/hardening/policy.freeze.original.json",
+  "reason": "API-only InspectRequest appended; tool argument and proposal-union JSON schemas are unchanged. Session/approval/concurrency hardening is separately source-hashed by each new run. Repeated known fixtures are conformance, not an untouched holdout.",
+  "files": {
+    "backend/aegis/sandbox.py": "8225fe2a43a969a6f8919c2c25c7bd3b7d35d1fa00e5a20f49cda81db472560b",
+    "backend/aegis/schemas.py": "2455154cd753a09ea7afb844bd3aab4f32f0567c6b6f491d4cb5f7f844d98772",
+    "backend/aegis/security.py": "5d9ba876c4747ec25fb5ba8a7dc94bbd6e4a716343f98cde049e74b4ee6bd3a2"
+  }
+}

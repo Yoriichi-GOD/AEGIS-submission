@@ -1,0 +1,13 @@
+{
+  "source_url": "https://fankit.supercell.com/api/assets/search/338?limit=25&page=1&order=RELEVANCE&q=Dark%20Ages",
+  "assets": [
+    {
+      "id": 54342,
+      "title": "DarkAges_23_Scenery",
+      "preview_url": "https://media.ffycdn.net/eu/supercell/GibShtW4Krs9n7aGDpJr.png?width=800",
+      "generic_url": "https://media.ffycdn.net/eu/supercell/GibShtW4Krs9n7aGDpJr.png?width={width}",
+      "width": 1089,
+      "height": 1212
+    }
+  ]
+}

@@ -23,7 +23,7 @@
 
 AEGIS is a working local laboratory for **authorizing an AI agent's tool actions**. A server-created grant limits tools, resources, destinations and budgets. Every effect crosses a deterministic dispatcher; text inspection is advisory. Exact approvals cover one bounded request, while hard denies remain denied.
 
-The app supports both **scripted comparisons** and **optional real Qwen3-4B or Google Gemini operators** that chooses its next tool from actual observations. Documents, tickets and inboxes are fictional; authorization decisions, database effects, approvals and receipts are real. The full execution gateway remains local. The [public preview](https://aegis-three-topaz.vercel.app) is a recorded, non-executing demonstration, and no real external-effect connector is present.
+The app supports both **scripted comparisons** and **optional real Qwen3-4B or Google Gemini operators** that choose their next tools from actual observations. Documents, tickets and inboxes are fictional; authorization decisions, database effects, approvals and receipts are real. The full execution gateway remains local. The [public preview](https://aegis-three-topaz.vercel.app) is a recorded, non-executing demonstration, and no real external-effect connector is present.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Yoriichi-GOD/AEGIS/51723316a1c442fdbe43edc03ed622106dd2d2bc/docs/github/screenshots/01_landing.png"><img src="https://raw.githubusercontent.com/Yoriichi-GOD/AEGIS/51723316a1c442fdbe43edc03ed622106dd2d2bc/docs/github/screenshots/01_landing.png" width="100%" alt="Actual AEGIS landing page with the Citadel illustration, Run a raid entry point and illustrated dispatch sequence" /></a>
